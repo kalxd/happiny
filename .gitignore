@@ -1,5 +1,4 @@
 /.cache/
 /build/
-/release/
 /compile_commands.json
 /xgffi/target/
