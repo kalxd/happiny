@@ -1,4 +1,23 @@
+import { VerticalBox } from "std-widgets.slint";
+import { Table } from "./table.slint";
+
+export * from "./state.slint";
+
 export component MainWindow inherits Window {
 	preferred-width: 800px;
 	preferred-height: 600px;
+
+	VerticalBox {
+		Table {
+			header-model: [
+				"id",
+				"名称",
+				"拼音",
+				"亮堂堂的色彩",
+				"HEX",
+				"RGB",
+				"CMYK"
+			];
+		}
+	}
 }

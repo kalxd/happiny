@@ -1,0 +1,10 @@
+
+export component Table inherits GridLayout {
+	in property <[string]> header-model;
+
+	Row {
+		for h in header-model: Text {
+			text: h;
+		}
+	}
+}
