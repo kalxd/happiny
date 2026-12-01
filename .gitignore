@@ -1,4 +1,3 @@
 /.cache/
 /build/
-/compile_commands.json
-/xgffi/target/
+/target/
