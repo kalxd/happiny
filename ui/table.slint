@@ -1,10 +1,30 @@
+import { ScrollView } from "std-widgets.slint";
 
-export component Table inherits GridLayout {
+export component Table inherits ScrollView {
 	in property <[string]> header-model;
 
-	Row {
-		for h in header-model: Text {
-			text: h;
+	out property <length> cell-height: 20px;
+
+	GridLayout {
+		Row {
+			for h in header-model: Rectangle {
+				height: cell-height;
+				background: lightgray;
+
+				Text {
+					text: h;
+				}
+			}
+		}
+
+		Row {
+			Text {
+				text: "1";
+			}
+		}
+
+		Row {
+			Text { text: "11"; }
 		}
 	}
 }

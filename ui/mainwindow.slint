@@ -1,4 +1,3 @@
-import { VerticalBox } from "std-widgets.slint";
 import { Table } from "./table.slint";
 
 export * from "./state.slint";
@@ -7,7 +6,7 @@ export component MainWindow inherits Window {
 	preferred-width: 800px;
 	preferred-height: 600px;
 
-	VerticalBox {
+	VerticalLayout {
 		Table {
 			header-model: [
 				"id",
