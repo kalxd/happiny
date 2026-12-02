@@ -1,15 +1,31 @@
 import { ScrollView } from "std-widgets.slint";
 import { AppState } from "./state.slint";
 
-export component Table inherits ScrollView {
-	in property <[string]> header-model;
+component TextCell inherits Rectangle {
+	in property <string> text;
 
-	out property <length> cell-height: 20px;
+	Text {
+		text: text;
+	}
+}
+
+export component Table inherits ScrollView {
+	property <[string]> header-model: [
+		"id",
+		"名称",
+		"拼音",
+		"亮堂堂的色彩",
+		"RGB",
+		"HEX",
+		"CMYK"
+	];
+	out property <length> header-height: 24px;
+	out property <length> cell-height: 22px;
 
 	GridLayout {
 		Row {
 			for h in header-model: Rectangle {
-				height: cell-height;
+				height: header-height;
 				background: lightgray;
 
 				Text {
@@ -18,14 +34,35 @@ export component Table inherits ScrollView {
 			}
 		}
 
-		Row {
-			Text {
-				text <=> AppState.search-text;
+		for color in AppState.colors: Row {
+			TextCell {
+				height: cell-height;
+				text: color.id;
 			}
-		}
-
-		Row {
-			Text { text: "11"; }
+			TextCell {
+				height: cell-height;
+				text: color.name;
+			}
+			TextCell {
+				height: cell-height;
+				text: color.pinyin;
+			}
+			Rectangle {
+				height: cell-height;
+				background: color.rgb;
+			}
+			TextCell {
+				height: cell-height;
+				text: AppState.rgbToString(color.rgb);
+			}
+			TextCell {
+				height: cell-height;
+				text: color.hex;
+			}
+			TextCell {
+				height: cell-height;
+				text: color.cmyk;
+			}
 		}
 	}
 }

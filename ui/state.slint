@@ -8,6 +8,27 @@ export struct CellItem {
 }
 
 export global AppState {
-	in property <[CellItem]> colors;
+	in property <[CellItem]> colors: [
+		{
+			id: "1",
+			rgb: rgb(1, 1, 1),
+			cmyk: "1, 2, 3,",
+			pinyin: "123",
+			name: "sfsdf",
+			hex: "#esdfsf"
+		},
+		{
+			id: "2",
+			rgb: rgb(100, 1, 100),
+			cmyk: "1, 2, 3,",
+			pinyin: "123",
+			name: "sfsdf",
+			hex: "#esdfsf"
+		}
+	];
 	in-out property <string> search-text;
+
+	public pure function rgbToString(color: color) -> string {
+		return "rgb(" + color.red + ", " + color.green + ", " + color.blue + ")";
+	}
 }
