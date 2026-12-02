@@ -1,0 +1,11 @@
+import { LineEdit, HorizontalBox } from "std-widgets.slint";
+import { AppState } from "./state.slint";
+
+export component SearchBar inherits HorizontalBox {
+	alignment: center;
+
+	LineEdit {
+		placeholder-text: "搜索颜色";
+		text <=> AppState.search-text;
+	}
+}

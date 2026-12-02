@@ -1,4 +1,5 @@
 import { Table } from "./table.slint";
+import { SearchBar } from "./searchbar.slint";
 
 export * from "./state.slint";
 
@@ -7,6 +8,8 @@ export component MainWindow inherits Window {
 	preferred-height: 600px;
 
 	VerticalLayout {
+		SearchBar {}
+
 		Table {
 			header-model: [
 				"id",

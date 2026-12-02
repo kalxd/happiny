@@ -1,4 +1,5 @@
 import { ScrollView } from "std-widgets.slint";
+import { AppState } from "./state.slint";
 
 export component Table inherits ScrollView {
 	in property <[string]> header-model;
@@ -19,7 +20,7 @@ export component Table inherits ScrollView {
 
 		Row {
 			Text {
-				text: "1";
+				text <=> AppState.search-text;
 			}
 		}
 

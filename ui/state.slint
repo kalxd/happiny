@@ -6,3 +6,8 @@ export struct CellItem {
 	name: string,
 	hex: string
 }
+
+export global AppState {
+	in property <[CellItem]> colors;
+	in-out property <string> search-text;
+}
