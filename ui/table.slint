@@ -1,12 +1,21 @@
-import { ScrollView } from "std-widgets.slint";
+import { ScrollView, Palette } from "std-widgets.slint";
 import { AppState } from "./state.slint";
 
 component TextCell inherits Rectangle {
 	in property <string> text;
 
-	Text {
+	label-text := Text {
 		text: text;
 	}
+
+	area := TouchArea {}
+
+	states [
+		get-focus when area.has-hover: {
+			background: Palette.selection-background;
+			label-text.color: Palette.selection-foreground;
+		}
+	]
 }
 
 export component Table inherits ScrollView {
