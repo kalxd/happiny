@@ -15,11 +15,18 @@ component HeanderCell inherits Rectangle {
 
 component TextCell inherits Rectangle {
 	in property <string> text;
-	border-color: Palette.border;
-	border-width: 1px;
 
-	label-text := Text {
-		text: text;
+	VerticalLayout {
+		label-text := Text {
+			horizontal-alignment: center;
+			text: text;
+		}
+
+		Rectangle {
+			height: 1px;
+			background: Palette.border;
+			vertical-stretch: 0;
+		}
 	}
 
 	area := TouchArea {}
