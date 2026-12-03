@@ -1,3 +1,4 @@
+use crate::model::text_to_clipboard;
 use crate::sample::CELL_ITEMS;
 use crate::{AppState, CellItem, MainWindow};
 use slint::{ComponentHandle, Global, ModelRc, Weak};
@@ -50,6 +51,12 @@ impl<'a> App<'a> {
 					weak_app.load_filterd(text);
 				}
 			}
-		})
+		});
+
+		self.app.on_copy_to_clipboard(|text| {
+			if let Err(err) = text_to_clipboard(text) {
+				eprintln!("{err}");
+			}
+		});
 	}
 }

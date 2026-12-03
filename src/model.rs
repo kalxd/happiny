@@ -22,3 +22,8 @@ impl StaticCellItem {
 		}
 	}
 }
+
+pub fn text_to_clipboard<S: AsRef<str>>(text: S) -> Result<(), arboard::Error> {
+	let mut clipbard = arboard::Clipboard::new()?;
+	clipbard.set_text(text.as_ref())
+}
