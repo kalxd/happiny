@@ -1,8 +1,22 @@
 import { ScrollView, Palette } from "std-widgets.slint";
 import { AppState } from "./state.slint";
 
+component HeanderCell inherits Rectangle {
+	in property <string> label;
+	background: Palette.control-background;
+	border-color: Palette.border;
+	border-width: 1px;
+
+	Text {
+		text: label;
+		color: Palette.control-foreground;
+	}
+}
+
 component TextCell inherits Rectangle {
 	in property <string> text;
+	border-color: Palette.border;
+	border-width: 1px;
 
 	label-text := Text {
 		text: text;
@@ -33,13 +47,9 @@ export component Table inherits ScrollView {
 
 	GridLayout {
 		Row {
-			for h in header-model: Rectangle {
+			for h in header-model: HeanderCell {
 				height: header-height;
-				background: lightgray;
-
-				Text {
-					text: h;
-				}
+				label: h;
 			}
 		}
 
