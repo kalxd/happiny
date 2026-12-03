@@ -1,16 +1,24 @@
 use crate::CellItem;
+use slint::Color;
 
 pub struct StaticCellItem {
-	id: u64,
-	name: &'static str,
-	color: (u8, u8, u8),
-	cmyk: (u8, u8, u8, u8),
-	hex: &'static str,
-	pinyin: &'static str,
+	pub id: i32,
+	pub name: &'static str,
+	pub rgb: Color,
+	pub cmyk: &'static str,
+	pub hex: &'static str,
+	pub pinyin: &'static str,
 }
 
 impl StaticCellItem {
 	pub fn toCellItem(self) -> CellItem {
-		todo!()
+		CellItem {
+			id: self.id,
+			name: self.name.into(),
+			rgb: self.rgb,
+			cmyk: self.cmyk.into(),
+			hex: self.hex.into(),
+			pinyin: self.pinyin.into(),
+		}
 	}
 }
