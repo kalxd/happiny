@@ -1,17 +1,55 @@
 use crate::sample::CELL_ITEMS;
-use crate::{AppState, MainWindow};
+use crate::{AppState, CellItem, MainWindow};
 use slint::{ComponentHandle, Global, ModelRc, Weak};
 
-pub struct AppModel(Weak<AppState<'static>>);
+#[derive(Clone)]
+struct AppModel(Weak<AppState<'static>>);
 
 impl AppModel {
-	pub fn new(window: &MainWindow) -> Self {
+	fn set_colors(&self, colors: &[CellItem]) {
+		if let Some(ptr) = self.0.upgrade() {
+			ptr.set_colors(ModelRc::from(colors));
+		}
+	}
+
+	fn load_all(&self) {
+		let xs = CELL_ITEMS.map(|item| item.to_cell_item());
+		self.set_colors(&xs);
+	}
+
+	fn load_filterd(&self, word: &str) {
+		let xs = CELL_ITEMS
+			.iter()
+			.filter(|item| item.pinyin.contains(word))
+			.map(|item| item.to_cell_item())
+			.collect::<Vec<_>>();
+		self.set_colors(&xs);
+	}
+}
+
+pub struct App<'a> {
+	app: AppState<'a>,
+	weak_app: AppModel,
+}
+
+impl<'a> App<'a> {
+	pub fn new(window: &'a MainWindow) -> Self {
 		let app = window.global::<AppState>();
+		let weak_app = AppModel(app.as_weak());
+		Self { app, weak_app }
+	}
 
-		let xs = CELL_ITEMS.map(|item| item.toCellItem());
-		app.set_colors(ModelRc::from(xs));
-
-		let app = app.as_weak();
-		Self(app)
+	pub fn setup(&self) {
+		self.app.on_start_search({
+			let weak_app = self.weak_app.clone();
+			move |text| {
+				let text = text.trim();
+				if text.is_empty() {
+					weak_app.load_all();
+				} else {
+					weak_app.load_filterd(text);
+				}
+			}
+		})
 	}
 }

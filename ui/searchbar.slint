@@ -7,5 +7,8 @@ export component SearchBar inherits HorizontalBox {
 	LineEdit {
 		placeholder-text: "搜索颜色";
 		text <=> AppState.search-text;
+		accepted(text) => {
+			AppState.start-search(text);
+		}
 	}
 }

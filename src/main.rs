@@ -7,7 +7,7 @@ mod sample;
 fn main() -> Result<(), slint::PlatformError> {
 	let mainwindow = MainWindow::new()?;
 
-	app::AppModel::new(&mainwindow);
+	app::App::new(&mainwindow).setup();
 
 	mainwindow.run()?;
 

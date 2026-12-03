@@ -11,7 +11,7 @@ pub struct StaticCellItem {
 }
 
 impl StaticCellItem {
-	pub fn toCellItem(self) -> CellItem {
+	pub fn to_cell_item(&self) -> CellItem {
 		CellItem {
 			id: self.id,
 			name: self.name.into(),
