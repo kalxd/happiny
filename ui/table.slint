@@ -15,11 +15,12 @@ component HeanderCell inherits Rectangle {
 
 component TextCell inherits Rectangle {
 	in property <string> text;
+	property <string> display-text: text;
 
 	VerticalLayout {
 		label-text := Text {
 			horizontal-alignment: center;
-			text: text;
+			text: display-text;
 		}
 
 		Rectangle {
@@ -29,7 +30,21 @@ component TextCell inherits Rectangle {
 		}
 	}
 
-	area := TouchArea {}
+	timer := Timer {
+		interval: 1s;
+		running: false;
+		triggered() => {
+			display-text = text;
+		}
+	}
+
+	area := TouchArea {
+		clicked() => {
+			display-text = "已复制";
+			AppState.copy-to-clipboard(text);
+			timer.start();
+		}
+	}
 
 	states [
 		get-focus when area.has-hover: {

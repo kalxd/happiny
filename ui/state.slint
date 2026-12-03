@@ -29,6 +29,7 @@ export global AppState {
 	in-out property <string> search-text;
 
 	callback start-search(string);
+	callback copy-to-clipboard(string);
 
 	public pure function rgbToString(color: color) -> string {
 		return "rgb(" + color.red + ", " + color.green + ", " + color.blue + ")";
