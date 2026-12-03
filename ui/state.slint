@@ -1,5 +1,5 @@
 export struct CellItem {
-	id: string,
+	id: int,
 	rgb: color,
 	cmyk: string,
 	pinyin: string,
@@ -10,7 +10,7 @@ export struct CellItem {
 export global AppState {
 	in property <[CellItem]> colors: [
 		{
-			id: "1",
+			id: 1,
 			rgb: rgb(1, 1, 1),
 			cmyk: "1, 2, 3,",
 			pinyin: "123",
@@ -18,7 +18,7 @@ export global AppState {
 			hex: "#esdfsf"
 		},
 		{
-			id: "2",
+			id: 2,
 			rgb: rgb(100, 1, 100),
 			cmyk: "1, 2, 3,",
 			pinyin: "123",
