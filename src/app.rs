@@ -58,5 +58,7 @@ impl<'a> App<'a> {
 				eprintln!("{err}");
 			}
 		});
+
+		self.weak_app.load_all();
 	}
 }
