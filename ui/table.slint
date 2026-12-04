@@ -1,7 +1,7 @@
-import { ScrollView, Palette } from "std-widgets.slint";
+import { ScrollView, Palette, ListView } from "std-widgets.slint";
 import { AppState } from "./state.slint";
 
-component HeanderCell inherits Rectangle {
+component HeaderCell inherits Rectangle {
 	in property <string> label;
 	background: Palette.control-background;
 	border-color: Palette.border;
@@ -16,6 +16,7 @@ component HeanderCell inherits Rectangle {
 component TextCell inherits Rectangle {
 	in property <string> text;
 	property <string> display-text: text;
+	horizontal-stretch: 1;
 
 	VerticalLayout {
 		label-text := Text {
@@ -54,7 +55,7 @@ component TextCell inherits Rectangle {
 	]
 }
 
-export component Table inherits ScrollView {
+export component Table inherits VerticalLayout {
 	property <[string]> header-model: [
 		"id",
 		"名称",
@@ -67,41 +68,49 @@ export component Table inherits ScrollView {
 	out property <length> header-height: 24px;
 	out property <length> cell-height: 22px;
 
-	GridLayout {
-		Row {
-			for h in header-model: HeanderCell {
-				height: header-height;
-				label: h;
-			}
+	HorizontalLayout {
+		for h in header-model: HeaderCell {
+			height: header-height;
+			label: h;
 		}
+	}
 
-		for color in AppState.colors: Row {
+	ListView {
+		for color in AppState.colors: HorizontalLayout {
 			TextCell {
 				height: cell-height;
+				width: parent.width / 7;
 				text: color.id;
 			}
 			TextCell {
 				height: cell-height;
+				width: parent.width / 7;
 				text: color.name;
 			}
 			TextCell {
 				height: cell-height;
+				width: parent.width / 7;
 				text: color.pinyin;
 			}
 			Rectangle {
+				horizontal-stretch: 1;
 				height: cell-height;
+				width: parent.width / 7;
 				background: color.rgb;
 			}
 			TextCell {
 				height: cell-height;
+				width: parent.width / 7;
 				text: AppState.rgbToString(color.rgb);
 			}
 			TextCell {
 				height: cell-height;
+				width: parent.width / 7;
 				text: color.hex;
 			}
 			TextCell {
 				height: cell-height;
+				width: parent.width / 7;
 				text: color.cmyk;
 			}
 		}
