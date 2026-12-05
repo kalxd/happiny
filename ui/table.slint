@@ -4,7 +4,7 @@ import { AppState, CellItem } from "./state.slint";
 component ListCell inherits Rectangle {
 	in property <string> text;
 	property <string> display-text: text;
-	horizontal-stretch: 1;
+	width: 33.333%;
 
 	VerticalLayout {
 		label-text := Text {
