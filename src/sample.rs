@@ -1,5 +1,7 @@
+// 由vespinquen生成。
 use crate::model::StaticCellItem;
 use slint::Color;
+
 pub const CELL_ITEMS: [StaticCellItem; 526] = [
 	StaticCellItem {
 		id: 1,
