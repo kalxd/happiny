@@ -8,6 +8,7 @@ export component MainWindow inherits Window {
 	preferred-width: 800px;
 	preferred-height: 600px;
 	forward-focus: focus-key;
+	icon: @image-url("../desktop/happiny.png");
 
 	VerticalLayout {
 		if AppState.is-show-search-bar: SearchBar {
