@@ -1,19 +1,7 @@
 import { ScrollView, Palette, ListView } from "std-widgets.slint";
-import { AppState } from "./state.slint";
+import { AppState, CellItem } from "./state.slint";
 
-component HeaderCell inherits Rectangle {
-	in property <string> label;
-	background: Palette.control-background;
-	border-color: Palette.border;
-	border-width: 1px;
-
-	Text {
-		text: label;
-		color: Palette.control-foreground;
-	}
-}
-
-component TextCell inherits Rectangle {
+component ListCell inherits Rectangle {
 	in property <string> text;
 	property <string> display-text: text;
 	horizontal-stretch: 1;
@@ -55,64 +43,55 @@ component TextCell inherits Rectangle {
 	]
 }
 
-export component Table inherits VerticalLayout {
-	property <[string]> header-model: [
-		"id",
-		"名称",
-		"拼音",
-		"亮堂堂的色彩",
-		"RGB",
-		"HEX",
-		"CMYK"
-	];
-	out property <length> header-height: 24px;
-	out property <length> cell-height: 22px;
+component ListRow inherits VerticalLayout {
+	in property <CellItem> item;
+
+	Rectangle {
+		height: 2px;
+		background: item.rgb;
+	}
 
 	HorizontalLayout {
-		for h in header-model: HeaderCell {
-			height: header-height;
-			label: h;
+		Rectangle {
+			width: 14px;
+			background: item.rgb;
+		}
+
+		VerticalLayout {
+			HorizontalLayout {
+				ListCell {
+					text: item.id;
+				}
+				ListCell {
+					text: item.name;
+				}
+				ListCell {
+					text: item.pinyin;
+				}
+			}
+			HorizontalLayout {
+				ListCell {
+					text: AppState.rgbToString(item.rgb);
+				}
+				ListCell {
+					text: item.cmyk;
+				}
+				ListCell {
+					text: item.hex;
+				}
+			}
 		}
 	}
 
-	ListView {
-		for color in AppState.colors: HorizontalLayout {
-			TextCell {
-				height: cell-height;
-				width: parent.width / 7;
-				text: color.id;
-			}
-			TextCell {
-				height: cell-height;
-				width: parent.width / 7;
-				text: color.name;
-			}
-			TextCell {
-				height: cell-height;
-				width: parent.width / 7;
-				text: color.pinyin;
-			}
-			Rectangle {
-				horizontal-stretch: 1;
-				height: cell-height;
-				width: parent.width / 7;
-				background: color.rgb;
-			}
-			TextCell {
-				height: cell-height;
-				width: parent.width / 7;
-				text: AppState.rgbToString(color.rgb);
-			}
-			TextCell {
-				height: cell-height;
-				width: parent.width / 7;
-				text: color.hex;
-			}
-			TextCell {
-				height: cell-height;
-				width: parent.width / 7;
-				text: color.cmyk;
-			}
-		}
+	Rectangle {
+		height: 2px;
+		background: item.rgb;
+	}
+}
+
+export component Table inherits ListView {
+	out property <length> cell-height: 22px;
+	for color in AppState.colors: ListRow {
+		item: color;
 	}
 }
