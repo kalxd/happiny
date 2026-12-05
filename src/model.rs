@@ -1,5 +1,5 @@
 use crate::CellItem;
-use slint::Color;
+use slint::{Color, SharedString};
 
 pub struct StaticCellItem {
 	pub id: i32,
@@ -23,7 +23,33 @@ impl StaticCellItem {
 	}
 }
 
-pub fn text_to_clipboard<S: AsRef<str>>(text: S) -> Result<(), arboard::Error> {
-	let mut clipbard = arboard::Clipboard::new()?;
-	clipbard.set_text(text.as_ref())
+#[cfg(unix)]
+fn set_to_clipboard<S: AsRef<str>>(text: S) -> Result<(), arboard::Error> {
+	use arboard::SetExtLinux;
+
+	let mut clipboard = arboard::Clipboard::new()?;
+	clipboard.set().wait().text(text.as_ref())
+}
+
+#[cfg(not(unix))]
+fn set_to_clipboard<S: AsRef<str>>(text: S) -> Result<(), arboard::Error> {
+	let mut clipboard = arboard::Clipboard::new()?;
+	clipboard.set_text(text.as_ref())
+}
+
+pub fn text_to_clipboard(text: SharedString) {
+	cfg_select! {
+		unix => {
+			std::thread::spawn(move || {
+				if let Err(e) = set_to_clipboard(text) {
+					eprintln!("{e}");
+				}
+			});
+		},
+		_ => {
+			if let Err(e) = set_to_clipboard(text) {
+				eprintln!("{e}");
+			}
+		}
+	}
 }

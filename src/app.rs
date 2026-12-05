@@ -53,11 +53,7 @@ impl<'a> App<'a> {
 			}
 		});
 
-		self.app.on_copy_to_clipboard(|text| {
-			if let Err(err) = text_to_clipboard(text) {
-				eprintln!("{err}");
-			}
-		});
+		self.app.on_copy_to_clipboard(text_to_clipboard);
 
 		self.weak_app.load_all();
 	}
