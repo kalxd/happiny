@@ -1,15 +1,26 @@
 import { Table } from "./table.slint";
 import { SearchBar } from "./searchbar.slint";
+import { AppState } from "./state.slint";
 
 export * from "./state.slint";
 
 export component MainWindow inherits Window {
 	preferred-width: 800px;
 	preferred-height: 600px;
+	forward-focus: focus-key;
 
 	VerticalLayout {
-		SearchBar {}
+		if AppState.is-show-search-bar: SearchBar {}
 
 		Table {}
+	}
+
+	focus-key := FocusScope {
+		KeyBinding {
+			keys: @keys(F);
+			activated => {
+				AppState.is-show-search-bar = true;
+			}
+		}
 	}
 }
