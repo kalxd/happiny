@@ -10,14 +10,19 @@ export component MainWindow inherits Window {
 	forward-focus: focus-key;
 
 	VerticalLayout {
-		if AppState.is-show-search-bar: SearchBar {}
+		if AppState.is-show-search-bar: SearchBar {
+			closed => {
+				AppState.is-show-search-bar = false;
+				root.focus();
+			}
+		}
 
 		Table {}
 	}
 
 	focus-key := FocusScope {
 		KeyBinding {
-			keys: @keys(F);
+			keys: @keys(Control + F);
 			activated => {
 				AppState.is-show-search-bar = true;
 			}

@@ -1,8 +1,8 @@
-import { LineEdit, HorizontalBox } from "std-widgets.slint";
+import { LineEdit, HorizontalBox, Button } from "std-widgets.slint";
 import { AppState } from "./state.slint";
 
 export component SearchBar inherits HorizontalBox {
-	alignment: center;
+	callback closed();
 
 	init => {
 		inputLine.focus();
@@ -11,8 +11,27 @@ export component SearchBar inherits HorizontalBox {
 	inputLine := LineEdit {
 		placeholder-text: "搜索颜色";
 		text <=> AppState.search-text;
+
 		accepted(text) => {
 			AppState.start-search(text);
+		}
+
+		key-pressed(ev) => {
+			if (ev.text == Key.Escape) {
+				closed();
+				return accept;
+			}
+
+			reject
+		}
+	}
+
+	Button {
+		horizontal-stretch: 0;
+		text: "⛒";
+
+		clicked => {
+			closed();
 		}
 	}
 }
