@@ -49,6 +49,9 @@ jobs:
         with:
           targets: ${{ matrix.target }}
 
+      - name: lookup
+        run: ls -l target/
+
       - name: Rust Cache
         uses: Swatinem/rust-cache@v2
         with:
@@ -58,7 +61,6 @@ jobs:
         uses: taiki-e/upload-rust-binary-action@v1
         with:
           bin: happiny
-          target: ${{ matrix.target }}
           archive: $bin-$tag-$target
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
