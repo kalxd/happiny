@@ -23,7 +23,7 @@ impl StaticCellItem {
 	}
 }
 
-#[cfg(unix)]
+#[cfg(target_os = "linux")]
 fn set_to_clipboard<S: AsRef<str>>(text: S) -> Result<(), arboard::Error> {
 	use arboard::SetExtLinux;
 
@@ -31,7 +31,7 @@ fn set_to_clipboard<S: AsRef<str>>(text: S) -> Result<(), arboard::Error> {
 	clipboard.set().wait().text(text.as_ref())
 }
 
-#[cfg(not(unix))]
+#[cfg(not(target_os = "linux"))]
 fn set_to_clipboard<S: AsRef<str>>(text: S) -> Result<(), arboard::Error> {
 	let mut clipboard = arboard::Clipboard::new()?;
 	clipboard.set_text(text.as_ref())
