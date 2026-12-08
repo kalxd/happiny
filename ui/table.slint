@@ -46,11 +46,6 @@ component ListCell inherits Rectangle {
 component ListRow inherits VerticalLayout {
 	in property <CellItem> item;
 
-	Rectangle {
-		height: 2px;
-		background: item.rgb;
-	}
-
 	HorizontalLayout {
 		Rectangle {
 			width: 14px;
@@ -81,11 +76,6 @@ component ListRow inherits VerticalLayout {
 				}
 			}
 		}
-	}
-
-	Rectangle {
-		height: 2px;
-		background: item.rgb;
 	}
 }
 
