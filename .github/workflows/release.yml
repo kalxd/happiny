@@ -27,9 +27,9 @@ jobs:
         include:
           - os: windows-latest
             target: x86_64-pc-windows-msvc
-          - os: macos-x64-latest
+          - os: macos-latest
             target: x86_64-apple-darwin
-          - os: macos-aarch64-latest
+          - os: macos-latest
             target: aarch64-apple-darwin
           - os: ubuntu-22.04
             target: x86_64-unknown-linux-gnu
@@ -68,5 +68,6 @@ jobs:
         with:
           bin: happiny
           archive: $bin-$tag-$target
+          target: ${{ matrix.target }}
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
