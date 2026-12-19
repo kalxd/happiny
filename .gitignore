@@ -1,3 +1,4 @@
 /.cache/
 /build/
-/target/
+/rust_out
+/compile_commands.json
