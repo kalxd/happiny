@@ -1,6 +1,5 @@
 target_sources(happiny
   PRIVATE
-  main.cc
+  mainwindow.cpp
+  main.cpp
 )
-
-
