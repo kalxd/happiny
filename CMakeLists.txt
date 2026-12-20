@@ -9,11 +9,7 @@ include_directories(${GTKMM_INCLUDE_DIRS})
 link_directories(${GTKMM_LIBRARY_DIRS})
 
 add_executable(happiny)
-
-target_sources(happiny
-  PRIVATE
-  app/main.cc
-)
+add_subdirectory(app)
 
 target_link_libraries(happiny
   ${GTKMM_LIBRARIES}
