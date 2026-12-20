@@ -5,13 +5,15 @@ set(CMAKE_CXX_STANDARD_REQUIRED ON)
 
 project(happiny)
 
+### gtkmm
 find_package(PkgConfig)
 pkg_check_modules(GTKMM gtkmm-4.0)
 
 include_directories(${GTKMM_INCLUDE_DIRS})
 link_directories(${GTKMM_LIBRARY_DIRS})
+### 结束
 
-# 我的Data库
+### 我的Data库
 set(DATA_TARGET_ROOT ${CMAKE_CURRENT_SOURCE_DIR}/data/target)
 add_library(data STATIC IMPORTED)
 set_target_properties(data PROPERTIES
@@ -20,6 +22,7 @@ set_target_properties(data PROPERTIES
   IMPORTED_LOCATION_RELEASE ${DATA_TARGET_ROOT}/release/libdata.a
   INTERFACE_INCLUDE_DIRECTORIES ${DATA_TARGET_ROOT}/cxxbridge/data/src
 )
+### 结束
 
 add_executable(happiny)
 add_subdirectory(app)
