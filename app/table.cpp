@@ -4,7 +4,6 @@
 #include <gtkmm/columnviewcolumn.h>
 #include <gtkmm/signallistitemfactory.h>
 #include <memory>
-#include <iostream>
 
 Glib::RefPtr<ColorTableModel> make_color_model(const Glib::ustring&& name) {
 	auto instance = new ColorTableModel { std::move(name) };
