@@ -4,6 +4,7 @@
 #include <gtkmm/columnviewcolumn.h>
 #include <gtkmm/signallistitemfactory.h>
 #include <memory>
+#include <iostream>
 
 Glib::RefPtr<ColorTableModel> make_color_model(const Glib::ustring&& name) {
 	auto instance = new ColorTableModel { std::move(name) };
@@ -19,13 +20,7 @@ Glib::RefPtr<Gtk::ColumnViewColumn> make_header_column(const Glib::ustring&& nam
 	});
 	factory->signal_bind().connect([](const Glib::RefPtr<Gtk::ListItem> item) {
 		auto model = std::dynamic_pointer_cast<ColorTableModel>(item->get_item());
-		if (not model) {
-			return ;
-		}
 		auto label = dynamic_cast<Gtk::Label*>(item->get_child());
-		if (not label) {
-			return ;
-		}
 		label->set_text(model->name);
 	});
 	return Gtk::ColumnViewColumn::create(name, factory);
