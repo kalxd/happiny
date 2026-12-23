@@ -11,9 +11,7 @@ MainWindow::MainWindow() {
 	Gtk::Button button;
 	main_layout.append(button);
 
-	auto table = Table {};
-	main_layout.append(table);
+	this->table.set_vexpand(true);
+	main_layout.append(this->table);
 	this->set_child(main_layout);
 }
-
-MainWindow::~MainWindow() {}

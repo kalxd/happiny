@@ -10,7 +10,6 @@ Glib::RefPtr<ColorTableModel> make_color_model(const Glib::ustring&& name) {
 	return Glib::make_refptr_for_instance(instance);
 }
 
-
 Glib::RefPtr<Gtk::ColumnViewColumn> make_header_column(const Glib::ustring&& name) {
 	auto factory = Gtk::SignalListItemFactory::create();
 	factory->signal_setup().connect([](const Glib::RefPtr<Gtk::ListItem> item) {
