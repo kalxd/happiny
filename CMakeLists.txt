@@ -20,7 +20,10 @@ set_target_properties(data PROPERTIES
   IMPORTED_CONFIGURATIONS "RELEASE;DEBUG"
   IMPORTED_LOCATION_DEBUG ${DATA_TARGET_ROOT}/debug/libdata.a
   IMPORTED_LOCATION_RELEASE ${DATA_TARGET_ROOT}/release/libdata.a
-  INTERFACE_INCLUDE_DIRECTORIES ${DATA_TARGET_ROOT}/cxxbridge/data/src
+)
+target_include_directories(data INTERFACE
+  ${DATA_TARGET_ROOT}/cxxbridge/data/src
+  ${DATA_TARGET_ROOT}/cxxbridge/rust
 )
 ### 结束
 

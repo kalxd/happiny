@@ -1,4 +1,5 @@
 #include "table.hpp"
+#include "glibmm/refptr.h"
 #include "gtkmm/enums.h"
 #include <gtkmm/box.h>
 #include <gtkmm/label.h>
@@ -9,11 +10,6 @@
 #include <gtkmm/stylecontext.h>
 #include <memory>
 
-Glib::RefPtr<ColorTableModel> make_color_model(const Glib::ustring&& name) {
-	auto instance = new ColorTableModel { std::move(name) };
-	return Glib::make_refptr_for_instance(instance);
-}
-
 Glib::RefPtr<Gtk::ColumnViewColumn> make_header_column(const Glib::ustring&& name) {
 	auto factory = Gtk::SignalListItemFactory::create();
 	factory->signal_setup().connect([](const Glib::RefPtr<Gtk::ListItem> item) {
@@ -23,7 +19,7 @@ Glib::RefPtr<Gtk::ColumnViewColumn> make_header_column(const Glib::ustring&& nam
 	factory->signal_bind().connect([](const Glib::RefPtr<Gtk::ListItem> item) {
 		auto model = std::dynamic_pointer_cast<ColorTableModel>(item->get_item());
 		auto label = dynamic_cast<Gtk::Label*>(item->get_child());
-		label->set_text(model->name);
+		label->set_text("yes");
 	});
 	return Gtk::ColumnViewColumn::create(name, factory);
 }
@@ -48,8 +44,7 @@ Table::Table() {
 	provider->load_from_string(".sb { background-color: rgb(20, 20, 200); }");
 	Gtk::StyleContext::add_provider_for_display(this->get_display(), provider, GTK_STYLE_PROVIDER_PRIORITY_APPLICATION);
 
-	this->store->append(make_color_model("彩色"));
-	this->store->append(make_color_model("黑白"));
+	this->setup_store();
 
 	auto selection_model = Gtk::SingleSelection::create(this->store);
 	this->column_view.set_model(selection_model);
@@ -64,4 +59,12 @@ Table::Table() {
 	}
 
 	this->set_child(this->column_view);
+}
+
+void Table::setup_store() {
+	auto models = XGData::get_models();
+	for (const auto model : models) {
+		auto model_ptr = new ColorTableModel { model };
+		this->store->append(Glib::make_refptr_for_instance(model_ptr));
+	}
 }

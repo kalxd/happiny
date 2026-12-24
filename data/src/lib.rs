@@ -9,10 +9,10 @@ mod ffi {
 	extern "Rust" {
 		type ColorItem;
 
-		fn get_models() -> Vec<ColorItem>;
+		fn get_models() -> [*const ColorItem; 1];
 	}
 }
 
-fn get_models() -> Vec<ColorItem> {
-	sample::COLOR_ITEMS.into_iter().collect()
+fn get_models() -> [*const ColorItem; 1] {
+	sample::COLOR_ITEMS.map(|item| &item as *const ColorItem)
 }
