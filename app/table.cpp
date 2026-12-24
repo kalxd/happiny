@@ -44,7 +44,8 @@ Glib::RefPtr<Gtk::ColumnViewColumn> make_color_Column(const Glib::ustring&& name
 
 Table::Table() {
 	auto provider = Gtk::CssProvider::create();
-	provider->load_from_string(".sb { background-color: lightgreen; } .thin { padding: 0; margin: 0; }");
+	provider->load_from_string(".thin { padding: 0; }");
+	provider->load_from_string(".sb { background-color: rgb(20, 20, 200); }");
 	Gtk::StyleContext::add_provider_for_display(this->get_display(), provider, GTK_STYLE_PROVIDER_PRIORITY_APPLICATION);
 
 	this->store->append(make_color_model("彩色"));

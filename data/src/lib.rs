@@ -1,11 +1,18 @@
+mod model;
+mod sample;
+
+use model::ColorItem;
+
 #[cxx::bridge]
 mod ffi {
 	#[namespace = "XGData"]
 	extern "Rust" {
-		fn print_hello();
+		type ColorItem;
+
+		fn get_models() -> Vec<ColorItem>;
 	}
 }
 
-fn print_hello() {
-	println!("hello world");
+fn get_models() -> Vec<ColorItem> {
+	sample::COLOR_ITEMS.into_iter().collect()
 }
