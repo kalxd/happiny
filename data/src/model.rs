@@ -8,11 +8,17 @@ impl Rgb {
 }
 
 #[derive(Debug)]
-pub struct ColorItem {
+pub(crate) struct ColorItem {
 	pub id: i32,
 	pub name: &'static str,
 	pub pinyin: &'static str,
 	pub hex: &'static str,
 	pub cmyk: &'static str,
 	pub rgb: Rgb,
+}
+
+impl ColorItem {
+	pub(crate) fn name(&self) -> &'static str {
+		self.name
+	}
 }

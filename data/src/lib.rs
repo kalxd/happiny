@@ -10,6 +10,8 @@ mod ffi {
 		type ColorItem;
 
 		fn get_models() -> [*const ColorItem; 1];
+
+		fn name(self: &ColorItem) -> &'static str;
 	}
 }
 

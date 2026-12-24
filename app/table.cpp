@@ -9,6 +9,7 @@
 #include <gtkmm/cssprovider.h>
 #include <gtkmm/stylecontext.h>
 #include <memory>
+#include <iostream>
 
 Glib::RefPtr<Gtk::ColumnViewColumn> make_header_column(const Glib::ustring&& name) {
 	auto factory = Gtk::SignalListItemFactory::create();
@@ -19,7 +20,8 @@ Glib::RefPtr<Gtk::ColumnViewColumn> make_header_column(const Glib::ustring&& nam
 	factory->signal_bind().connect([](const Glib::RefPtr<Gtk::ListItem> item) {
 		auto model = std::dynamic_pointer_cast<ColorTableModel>(item->get_item());
 		auto label = dynamic_cast<Gtk::Label*>(item->get_child());
-		label->set_text("yes");
+		auto name = model->item->name();
+		label->set_text(model->item->name());
 	});
 	return Gtk::ColumnViewColumn::create(name, factory);
 }
