@@ -1,6 +1,6 @@
 use crate::model::{ColorItem, Rgb};
 
-pub const COLOR_ITEMS: [ColorItem; 1] = [ColorItem {
+pub static COLOR_ITEMS: [ColorItem; 1] = [ColorItem {
 	id: 1,
 	name: "乳白",
 	pinyin: "rubai",

@@ -9,12 +9,12 @@ mod ffi {
 	extern "Rust" {
 		type ColorItem;
 
-		fn get_models() -> [*const ColorItem; 1];
+		fn get_models() -> &'static [ColorItem];
 
 		fn name(self: &ColorItem) -> &'static str;
 	}
 }
 
-fn get_models() -> [*const ColorItem; 1] {
-	sample::COLOR_ITEMS.map(|item| &item as *const ColorItem)
+fn get_models() -> &'static [ColorItem] {
+	&sample::COLOR_ITEMS
 }
