@@ -1,4 +1,4 @@
-use crate::model::{ColorItem, Rgb};
+use crate::model::ColorItem;
 
 pub static COLOR_ITEMS: [ColorItem; 1] = [ColorItem {
 	id: 1,
@@ -6,5 +6,5 @@ pub static COLOR_ITEMS: [ColorItem; 1] = [ColorItem {
 	pinyin: "rubai",
 	hex: "#f9f4dc",
 	cmyk: "cmyk(4, 5, 18, 0)",
-	rgb: Rgb::new(249, 244, 220),
+	rgb: "rgb(100, 100, 100)",
 }];

@@ -62,8 +62,32 @@ Table::Table() {
 		});
 		this->column_view.append_column(col);
 	}
+	{
+		auto col = make_header_column("拼音", [](auto& item) {
+			return item.pinyin();
+		});
+		this->column_view.append_column(col);
+	}
  	{
 		auto col = make_color_Column("颜色");
+		this->column_view.append_column(col);
+	}
+	{
+		auto col = make_header_column("RGB", [](auto& item) {
+			return item.rgb();
+		});
+		this->column_view.append_column(col);
+	}
+	{
+		auto col = make_header_column("CMYK", [](auto& item) {
+			return item.cmyk();
+		});
+		this->column_view.append_column(col);
+	}
+	{
+		auto col = make_header_column("HEX", [](auto& item) {
+			return item.hex();
+		});
 		this->column_view.append_column(col);
 	}
 
