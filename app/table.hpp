@@ -11,9 +11,9 @@
 
 class ColorTableModel: public Glib::Object {
 public:
-	const XGData::ColorItem* const item;
+	const XGData::ColorItem& item;
 
-	explicit ColorTableModel(const XGData::ColorItem* const item) : item(item) {}
+	explicit ColorTableModel(const XGData::ColorItem& item) : item(item) {}
 	~ColorTableModel() = default;
 };
 

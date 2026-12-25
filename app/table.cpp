@@ -19,7 +19,7 @@ Glib::RefPtr<Gtk::ColumnViewColumn> make_header_column(const Glib::ustring&& nam
 	factory->signal_bind().connect([](const Glib::RefPtr<Gtk::ListItem> item) {
 		auto model = std::dynamic_pointer_cast<ColorTableModel>(item->get_item());
 		auto label = dynamic_cast<Gtk::Label*>(item->get_child());
-		auto s = std::string(model->item->name());
+		auto s = std::string(model->item.name());
 		label->set_text(s);
 	});
 	return Gtk::ColumnViewColumn::create(name, factory);
@@ -65,7 +65,7 @@ Table::Table() {
 void Table::setup_store() {
 	auto models = XGData::get_models();
 	for (const auto& model : models) {
-		auto model_ptr = new ColorTableModel { &model };
+		auto model_ptr = new ColorTableModel { model };
 		this->store->append(Glib::make_refptr_for_instance(model_ptr));
 	}
 }
