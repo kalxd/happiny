@@ -1,6 +1,4 @@
 #include "table.hpp"
-#include "glibmm/refptr.h"
-#include "gtkmm/enums.h"
 #include <gtkmm/box.h>
 #include <gtkmm/label.h>
 #include <gtkmm/singleselection.h>
@@ -8,19 +6,27 @@
 #include <gtkmm/signallistitemfactory.h>
 #include <gtkmm/cssprovider.h>
 #include <gtkmm/stylecontext.h>
+#include <lib.rs.h>
 #include <memory>
+#include <concepts>
 
-Glib::RefPtr<Gtk::ColumnViewColumn> make_header_column(const Glib::ustring&& name) {
+template <typename F>
+concept ModelFieldString = requires(F f, const XGData::ColorItem& item) {
+{ f(item) } -> std::same_as<rust::Str>;
+};
+
+template <ModelFieldString F>
+Glib::RefPtr<Gtk::ColumnViewColumn> make_header_column(const Glib::ustring&& name, F f) {
 	auto factory = Gtk::SignalListItemFactory::create();
 	factory->signal_setup().connect([](const Glib::RefPtr<Gtk::ListItem> item) {
 		auto label = Gtk::make_managed<Gtk::Label>("");
 		item->set_child(*label);
 	});
-	factory->signal_bind().connect([](const Glib::RefPtr<Gtk::ListItem> item) {
+	factory->signal_bind().connect([f](const Glib::RefPtr<Gtk::ListItem> item) {
 		auto model = std::dynamic_pointer_cast<ColorTableModel>(item->get_item());
 		auto label = dynamic_cast<Gtk::Label*>(item->get_child());
-		auto s = std::string(model->item.name());
-		label->set_text(s);
+		auto s = f(model->item);
+		label->set_text(Glib::ustring(s.begin(), s.end()));
 	});
 	return Gtk::ColumnViewColumn::create(name, factory);
 }
@@ -51,10 +57,12 @@ Table::Table() {
 	this->column_view.set_model(selection_model);
 
 	{
-		auto col = make_header_column("名称");
+		auto col = make_header_column("名称", [](auto& item) {
+			return item.name();
+		});
 		this->column_view.append_column(col);
 	}
-	{
+ 	{
 		auto col = make_color_Column("颜色");
 		this->column_view.append_column(col);
 	}
