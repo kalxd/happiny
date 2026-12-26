@@ -1,5 +1,4 @@
 #include "table.hpp"
-#include "model/colormodel.hpp"
 #include <gtkmm/box.h>
 #include <gtkmm/label.h>
 #include <gtkmm/signallistitemfactory.h>
