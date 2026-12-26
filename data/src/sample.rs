@@ -8,3 +8,8 @@ pub static COLOR_ITEMS: [ColorItem; 1] = [ColorItem {
 	cmyk: "cmyk(4, 5, 18, 0)",
 	rgb: "rgb(100, 100, 100)",
 }];
+
+pub static COLOR_CSS: &str = r#"
+.color-id-1 {
+background-color: rgb(250, 100, 100);
+}"#;

@@ -10,6 +10,7 @@ mod ffi {
 		type ColorItem;
 
 		fn get_models() -> &'static [ColorItem];
+		fn get_color_css() -> &'static str;
 
 		fn id(self: &ColorItem) -> i32;
 		fn name(self: &ColorItem) -> &'static str;
@@ -22,4 +23,8 @@ mod ffi {
 
 fn get_models() -> &'static [ColorItem] {
 	&sample::COLOR_ITEMS
+}
+
+fn get_color_css() -> &'static str {
+	sample::COLOR_CSS
 }

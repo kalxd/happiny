@@ -4,8 +4,6 @@
 #include <gtkmm/singleselection.h>
 #include <gtkmm/columnviewcolumn.h>
 #include <gtkmm/signallistitemfactory.h>
-#include <gtkmm/cssprovider.h>
-#include <gtkmm/stylecontext.h>
 #include <lib.rs.h>
 #include <memory>
 #include <concepts>
@@ -39,18 +37,13 @@ Glib::RefPtr<Gtk::ColumnViewColumn> make_color_Column(const Glib::ustring&& name
 	});
 	factory->signal_bind().connect([](const Glib::RefPtr<Gtk::ListItem> item) {
 		auto box = dynamic_cast<Gtk::Box*>(item->get_child());
-		box->add_css_class("sb");
+		box->add_css_class("color-id-1");
 		box->get_parent()->add_css_class("thin");
 	});
 	return Gtk::ColumnViewColumn::create(name, factory);
 }
 
 Table::Table() {
-	auto provider = Gtk::CssProvider::create();
-	provider->load_from_string(".thin { padding: 0; }");
-	provider->load_from_string(".sb { background-color: rgb(20, 20, 200); }");
-	Gtk::StyleContext::add_provider_for_display(this->get_display(), provider, GTK_STYLE_PROVIDER_PRIORITY_APPLICATION);
-
 	this->setup_store();
 
 	auto selection_model = Gtk::SingleSelection::create(this->store);
