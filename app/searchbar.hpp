@@ -2,10 +2,8 @@
 #include <gtkmm/searchentry.h>
 
 class SearchBar: public Gtk::SearchBar {
-private:
-	Gtk::SearchEntry entry;
-
 public:
+	Gtk::SearchEntry entry;
 	explicit SearchBar();
 	~SearchBar() = default;
 };

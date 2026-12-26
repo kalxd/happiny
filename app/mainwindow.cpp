@@ -30,4 +30,9 @@ MainWindow::MainWindow() {
 	this->table.set_vexpand(true);
 	main_layout.append(this->table);
 	this->set_child(main_layout);
+
+	this->search_bar.entry.signal_search_changed().connect([this]() {
+		const auto word = this->search_bar.entry.get_text();
+		this->table.set_search(word);
+	});
 }

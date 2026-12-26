@@ -1,10 +1,7 @@
 #include "table.hpp"
-#include "glibmm/ustring.h"
 #include "model/colormodel.hpp"
 #include <gtkmm/box.h>
 #include <gtkmm/label.h>
-#include <gtkmm/singleselection.h>
-#include <gtkmm/columnviewcolumn.h>
 #include <gtkmm/signallistitemfactory.h>
 #include <memory>
 #include <concepts>
@@ -52,10 +49,30 @@ Glib::RefPtr<Gtk::ColumnViewColumn> make_color_Column(const Glib::ustring&& name
 Table::Table() {
 	this->setup_store();
 
-	this->filter_model = create_filter_model(this->store);
-	auto selection_model = Gtk::SingleSelection::create(this->store);
-	this->column_view.set_model(selection_model);
+	const auto express =
+		Gtk::ClosureExpression<Glib::ustring>::create([](const Glib::RefPtr<Glib::ObjectBase>& item) -> Glib::ustring {
+			const auto model = std::dynamic_pointer_cast<ColorTableModel>(item);
+			const auto s = model->item.pinyin();
+			auto result = Glib::ustring(s.begin(), s.end());
+			return result;
+		});
+	this->string_filter = Gtk::StringFilter::create(express);
+	this->filter_model = Gtk::FilterListModel::create(this->store, this->string_filter);
+	this->selection_model = Gtk::SingleSelection::create(this->store);
+	this->column_view.set_model(this->selection_model);
 
+	this->setup_gui();
+}
+
+void Table::setup_store() {
+	auto models = XGData::get_models();
+	for (const auto& model : models) {
+		auto model_ptr = new ColorTableModel { model };
+		this->store->append(Glib::make_refptr_for_instance(model_ptr));
+	}
+}
+
+void Table::setup_gui() {
 	{
 		auto col = make_header_column("编号", [](auto& item) {
 			const auto id= item.id();
@@ -101,10 +118,11 @@ Table::Table() {
 	this->set_child(this->column_view);
 }
 
-void Table::setup_store() {
-	auto models = XGData::get_models();
-	for (const auto& model : models) {
-		auto model_ptr = new ColorTableModel { model };
-		this->store->append(Glib::make_refptr_for_instance(model_ptr));
-	}
+void Table::set_search(const Glib::ustring& word) {
+	this->string_filter->set_search(word);
+	this->selection_model->set_model(this->filter_model);
+}
+
+void Table::clear_search() {
+	this->selection_model->set_model(this->store);
 }
