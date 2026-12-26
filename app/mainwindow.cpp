@@ -23,8 +23,9 @@ MainWindow::MainWindow() {
 	this->set_default_size(800, 600);
 
 	auto main_layout = Gtk::Box { Gtk::Orientation::VERTICAL };
-	Gtk::Button button;
-	main_layout.append(button);
+
+	main_layout.append(this->search_bar);
+	this->search_bar.set_key_capture_widget(*this);
 
 	this->table.set_vexpand(true);
 	main_layout.append(this->table);
