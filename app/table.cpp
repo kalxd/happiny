@@ -8,6 +8,7 @@
 #include <lib.rs.h>
 #include <memory>
 #include <concepts>
+#include <string>
 
 Glib::ustring to_ustring(const rust::Str& input) {
 	return Glib::ustring(input.begin(), input.end());
@@ -54,6 +55,13 @@ Table::Table() {
 	auto selection_model = Gtk::SingleSelection::create(this->store);
 	this->column_view.set_model(selection_model);
 
+	{
+		auto col = make_header_column("编号", [](auto& item) {
+			const auto id= item.id();
+			return to_ustring(std::to_string(id));
+		});
+		this->column_view.append_column(col);
+	}
 	{
 		auto col = make_header_column("名称", [](auto& item) {
 			return to_ustring(item.name());
