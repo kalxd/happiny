@@ -1,11 +1,11 @@
 #include "table.hpp"
 #include "glibmm/ustring.h"
+#include "model/colormodel.hpp"
 #include <gtkmm/box.h>
 #include <gtkmm/label.h>
 #include <gtkmm/singleselection.h>
 #include <gtkmm/columnviewcolumn.h>
 #include <gtkmm/signallistitemfactory.h>
-#include <lib.rs.h>
 #include <memory>
 #include <concepts>
 #include <string>
@@ -52,6 +52,7 @@ Glib::RefPtr<Gtk::ColumnViewColumn> make_color_Column(const Glib::ustring&& name
 Table::Table() {
 	this->setup_store();
 
+	this->filter_model = create_filter_model(this->store);
 	auto selection_model = Gtk::SingleSelection::create(this->store);
 	this->column_view.set_model(selection_model);
 
