@@ -10,6 +10,9 @@ pub static COLOR_ITEMS: [ColorItem; 1] = [ColorItem {
 }];
 
 pub static COLOR_CSS: &str = r#"
+.thin {
+padding: 0;
+}
 .color-id-1 {
 background-color: rgb(250, 100, 100);
 }"#;

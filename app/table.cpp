@@ -1,4 +1,5 @@
 #include "table.hpp"
+#include "glibmm/ustring.h"
 #include <gtkmm/box.h>
 #include <gtkmm/label.h>
 #include <gtkmm/singleselection.h>
@@ -8,9 +9,13 @@
 #include <memory>
 #include <concepts>
 
+Glib::ustring to_ustring(const rust::Str& input) {
+	return Glib::ustring(input.begin(), input.end());
+}
+
 template <typename F>
 concept ModelFieldString = requires(F f, const XGData::ColorItem& item) {
-{ f(item) } -> std::same_as<rust::Str>;
+{ f(item) } -> std::same_as<Glib::ustring>;
 };
 
 template <ModelFieldString F>
@@ -24,7 +29,7 @@ Glib::RefPtr<Gtk::ColumnViewColumn> make_header_column(const Glib::ustring&& nam
 		auto model = std::dynamic_pointer_cast<ColorTableModel>(item->get_item());
 		auto label = dynamic_cast<Gtk::Label*>(item->get_child());
 		auto s = f(model->item);
-		label->set_text(Glib::ustring(s.begin(), s.end()));
+		label->set_text(s);
 	});
 	return Gtk::ColumnViewColumn::create(name, factory);
 }
@@ -51,13 +56,13 @@ Table::Table() {
 
 	{
 		auto col = make_header_column("名称", [](auto& item) {
-			return item.name();
+			return to_ustring(item.name());
 		});
 		this->column_view.append_column(col);
 	}
 	{
 		auto col = make_header_column("拼音", [](auto& item) {
-			return item.pinyin();
+			return to_ustring(item.pinyin());
 		});
 		this->column_view.append_column(col);
 	}
@@ -67,19 +72,19 @@ Table::Table() {
 	}
 	{
 		auto col = make_header_column("RGB", [](auto& item) {
-			return item.rgb();
+			return to_ustring(item.rgb());
 		});
 		this->column_view.append_column(col);
 	}
 	{
 		auto col = make_header_column("CMYK", [](auto& item) {
-			return item.cmyk();
+			return to_ustring(item.cmyk());
 		});
 		this->column_view.append_column(col);
 	}
 	{
 		auto col = make_header_column("HEX", [](auto& item) {
-			return item.hex();
+			return to_ustring(item.hex());
 		});
 		this->column_view.append_column(col);
 	}
