@@ -5,6 +5,7 @@
 #include <memory>
 #include <concepts>
 #include <string>
+#include <format>
 
 Glib::ustring to_ustring(const rust::Str& input) {
 	return Glib::ustring(input.begin(), input.end());
@@ -39,7 +40,10 @@ Glib::RefPtr<Gtk::ColumnViewColumn> make_color_Column(const Glib::ustring&& name
 	});
 	factory->signal_bind().connect([](const Glib::RefPtr<Gtk::ListItem> item) {
 		auto box = dynamic_cast<Gtk::Box*>(item->get_child());
-		box->add_css_class("color-id-1");
+		auto model = std::dynamic_pointer_cast<ColorTableModel>(item->get_item());
+		const auto id = model->item.id();
+		const auto kls = std::format("color-id-{}", id);
+		box->add_css_class(kls);
 		box->get_parent()->add_css_class("thin");
 	});
 	return Gtk::ColumnViewColumn::create(name, factory);
