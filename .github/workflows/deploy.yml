@@ -1,0 +1,114 @@
+name: Cross-Platform Build & Release
+
+on:
+  push:
+    tags: [ 'v*' ]
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    name: Build on ${{ matrix.os }}
+    runs-on: ${{ matrix.os }}
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - os: ubuntu-latest
+            artifact_name: happiny-linux
+            executable: happiny
+          - os: macos-latest
+            artifact_name: happiny-macos
+            executable: happiny
+          - os: windows-latest
+            artifact_name: happiny-windows.exe
+            executable: happiny.exe
+
+    steps:
+      - uses: actions/checkout@v4
+
+      # ---------- Rust 工具链 ----------
+      - name: Install Rust (stable)
+        uses: dtolnay/rust-toolchain@stable
+
+      - name: Cache Rust dependencies
+        uses: Swatinem/rust-cache@v2
+        with:
+          workspaces: data -> target
+
+      # ---------- Linux 依赖 ----------
+      - name: Install deps (Linux)
+        if: runner.os == 'Linux'
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y build-essential cmake pkg-config libgtkmm-4.0-dev
+
+      # ---------- macOS 依赖 ----------
+      - name: Install deps (macOS)
+        if: runner.os == 'macOS'
+        run: |
+          brew install cmake pkg-config gtkmm4 gtk4
+
+      # ---------- Windows 依赖 (MSYS2 / MinGW) ----------
+      - name: Install deps (Windows)
+        if: runner.os == 'Windows'
+        uses: msys2/setup-msys2@v2
+        with:
+          msystem: MINGW64
+          update: true
+          install: >-
+            mingw-w64-x86_64-gcc
+            mingw-w64-x86_64-cmake
+            mingw-w64-x86_64-ninja
+            mingw-w64-x86_64-pkg-config
+            mingw-w64-x86_64-gtkmm4
+            mingw-w64-x86_64-gtk4
+
+      # ---------- 构建 Rust 静态库 ----------
+      - name: Build Rust (release)
+        working-directory: data
+        run: cargo build --release
+        shell: bash
+
+      # ---------- CMake 构建 C++ 主程序 ----------
+      - name: Configure CMake
+        shell: bash
+        run: |
+          if [ "${{ runner.os }}" = "Windows" ]; then
+            # 在 MSYS2 MinGW64 环境下使用 MinGW Makefiles
+            cmake -B release -G "MinGW Makefiles" -DCMAKE_BUILD_TYPE=Release
+          else
+            cmake -B release -DCMAKE_BUILD_TYPE=Release
+          fi
+
+      - name: Build C++
+        shell: bash
+        run: cmake --build release --parallel
+
+      # ---------- 上传构建产物 ----------
+      - name: Upload artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: ${{ matrix.artifact_name }}
+          path: release/${{ matrix.executable }}
+
+  release:
+    name: Publish Release
+    needs: build
+    if: github.ref_type == 'tag'
+    runs-on: ubuntu-latest
+    steps:
+      - name: Download all artifacts
+        uses: actions/download-artifact@v4
+        with:
+          path: artifacts
+
+      - name: Display structure
+        run: ls -R artifacts
+
+      - name: Publish to GitHub Release
+        uses: softprops/action-gh-release@v3
+        with:
+          files: artifacts/**/*
+          generate_release_notes: true
