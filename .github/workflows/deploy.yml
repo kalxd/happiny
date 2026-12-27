@@ -17,15 +17,19 @@ jobs:
       matrix:
         include:
           - os: windows-latest
+            shell: msys2 {0}
             target: x86_64-pc-windows-msvc
             artifact_name: happiny-windows-x64.zip
           - os: macos-latest
+            shell: bash
             target: x86_64-apple-darwin
             artifact_name: happiny-macos-amd64.tar.gz
           - os: macos-latest
+            shell: bash
             target: aarch64-apple-darwin
             artifact_name: happiny-macos-arm64.tar.gz
           - os: ubuntu-22.04
+            shell: bash
             target: x86_64-unknown-linux-gnu
             artifact_name: happiny-linux-x64.tar.gz
 
@@ -72,14 +76,14 @@ jobs:
 
       # ================= 3. 编译 Rust 静态库 =================
       - name: Build Rust static library
-        shell: ${{ runner.os == 'Windows' && 'msys2 {0}' || 'bash' }}
+        shell: ${{ matrix.shell }}
         run: |
           cd data
           cargo build --release
 
       # ================= 4. 编译 C++ 主程序 =================
       - name: Build C++ Application
-        shell: ${{ runner.os == 'Windows' && 'msys2 {0}' || 'bash' }}
+        shell: ${{ matrix.shell }
         run: |
           cmake -B release -DCMAKE_BUILD_TYPE=Release
           cmake --build release --config Release -j$(nproc)
