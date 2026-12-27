@@ -4739,2108 +4739,2108 @@ pub static COLOR_ITEMS: [ColorItem; 526] = [
 ];
 pub static COLOR_CSS: &str = r#"
 .thin { padding: 0; }
-	.color-id-1 {
-		background-color: rgb(249, 244, 220);
-		}
-
-	.color-id-2 {
-		background-color: rgb(249, 236, 195);
-		}
-
-	.color-id-3 {
-		background-color: rgb(248, 223, 114);
-		}
-
-	.color-id-4 {
-		background-color: rgb(248, 223, 112);
-		}
-
-	.color-id-5 {
-		background-color: rgb(251, 218, 65);
-		}
-
-	.color-id-6 {
-		background-color: rgb(254, 215, 26);
-		}
-
-	.color-id-7 {
-		background-color: rgb(247, 222, 152);
-		}
-
-	.color-id-8 {
-		background-color: rgb(248, 216, 106);
-		}
-
-	.color-id-9 {
-		background-color: rgb(252, 211, 55);
-		}
-
-	.color-id-10 {
-		background-color: rgb(252, 210, 23);
-		}
-
-	.color-id-11 {
-		background-color: rgb(254, 209, 16);
-		}
-
-	.color-id-12 {
-		background-color: rgb(246, 222, 173);
-		}
-
-	.color-id-13 {
-		background-color: rgb(247, 218, 148);
-		}
-
-	.color-id-14 {
-		background-color: rgb(249, 211, 103);
-		}
-
-	.color-id-15 {
-		background-color: rgb(251, 205, 49);
-		}
-
-	.color-id-16 {
-		background-color: rgb(252, 203, 22);
-		}
-
-	.color-id-17 {
-		background-color: rgb(254, 204, 17);
-		}
-
-	.color-id-18 {
-		background-color: rgb(251, 200, 47);
-		}
-
-	.color-id-19 {
-		background-color: rgb(252, 197, 21);
-		}
-
-	.color-id-20 {
-		background-color: rgb(252, 195, 7);
-		}
-
-	.color-id-21 {
-		background-color: rgb(248, 195, 135);
-		}
-
-	.color-id-22 {
-		background-color: rgb(247, 193, 115);
-		}
-
-	.color-id-23 {
-		background-color: rgb(251, 185, 41);
-		}
-
-	.color-id-24 {
-		background-color: rgb(251, 182, 18);
-		}
-
-	.color-id-25 {
-		background-color: rgb(252, 183, 10);
-		}
-
-	.color-id-26 {
-		background-color: rgb(249, 166, 51);
-		}
-
-	.color-id-27 {
-		background-color: rgb(251, 164, 20);
-		}
-
-	.color-id-28 {
-		background-color: rgb(252, 161, 6);
-		}
-
-	.color-id-29 {
-		background-color: rgb(252, 161, 4);
-		}
-
-	.color-id-30 {
-		background-color: rgb(252, 140, 35);
-		}
-
-	.color-id-31 {
-		background-color: rgb(250, 142, 22);
-		}
-
-	.color-id-32 {
-		background-color: rgb(255, 153, 0);
-		}
-
-	.color-id-33 {
-		background-color: rgb(251, 139, 5);
-		}
-
-	.color-id-34 {
-		background-color: rgb(233, 221, 182);
-		}
-
-	.color-id-35 {
-		background-color: rgb(238, 208, 69);
-		}
-
-	.color-id-36 {
-		background-color: rgb(242, 206, 43);
-		}
-
-	.color-id-37 {
-		background-color: rgb(241, 202, 23);
-		}
-
-	.color-id-38 {
-		background-color: rgb(221, 200, 113);
-		}
-
-	.color-id-39 {
-		background-color: rgb(223, 194, 67);
-		}
-
-	.color-id-40 {
-		background-color: rgb(226, 192, 39);
-		}
-
-	.color-id-41 {
-		background-color: rgb(228, 191, 17);
-		}
-
-	.color-id-42 {
-		background-color: rgb(210, 180, 44);
-		}
-
-	.color-id-43 {
-		background-color: rgb(210, 177, 22);
-		}
-
-	.color-id-44 {
-		background-color: rgb(183, 174, 143);
-		}
-
-	.color-id-45 {
-		background-color: rgb(173, 158, 85);
-		}
-
-	.color-id-46 {
-		background-color: rgb(142, 128, 75);
-		}
-
-	.color-id-47 {
-		background-color: rgb(136, 115, 34);
-		}
-
-	.color-id-48 {
-		background-color: rgb(134, 112, 24);
-		}
-
-	.color-id-49 {
-		background-color: rgb(104, 94, 72);
-		}
-
-	.color-id-50 {
-		background-color: rgb(105, 94, 69);
-		}
-
-	.color-id-51 {
-		background-color: rgb(100, 88, 34);
-		}
-
-	.color-id-52 {
-		background-color: rgb(94, 83, 20);
-		}
-
-	.color-id-53 {
-		background-color: rgb(249, 241, 219);
-		}
-
-	.color-id-54 {
-		background-color: rgb(248, 232, 193);
-		}
-
-	.color-id-55 {
-		background-color: rgb(249, 215, 112);
-		}
-
-	.color-id-56 {
-		background-color: rgb(255, 201, 12);
-		}
-
-	.color-id-57 {
-		background-color: rgb(242, 230, 206);
-		}
-
-	.color-id-58 {
-		background-color: rgb(240, 214, 149);
-		}
-
-	.color-id-59 {
-		background-color: rgb(244, 206, 105);
-		}
-
-	.color-id-60 {
-		background-color: rgb(246, 196, 48);
-		}
-
-	.color-id-61 {
-		background-color: rgb(249, 193, 22);
-		}
-
-	.color-id-62 {
-		background-color: rgb(249, 189, 16);
-		}
-
-	.color-id-63 {
-		background-color: rgb(229, 211, 170);
-		}
-
-	.color-id-64 {
-		background-color: rgb(232, 176, 4);
-		}
-
-	.color-id-65 {
-		background-color: rgb(235, 177, 13);
-		}
-
-	.color-id-66 {
-		background-color: rgb(217, 164, 14);
-		}
-
-	.color-id-67 {
-		background-color: rgb(181, 170, 144);
-		}
-
-	.color-id-68 {
-		background-color: rgb(182, 164, 118);
-		}
-
-	.color-id-69 {
-		background-color: rgb(183, 141, 18);
-		}
-
-	.color-id-70 {
-		background-color: rgb(135, 114, 62);
-		}
-
-	.color-id-71 {
-		background-color: rgb(135, 104, 24);
-		}
-
-	.color-id-72 {
-		background-color: rgb(138, 105, 19);
-		}
-
-	.color-id-73 {
-		background-color: rgb(74, 64, 53);
-		}
-
-	.color-id-74 {
-		background-color: rgb(77, 64, 48);
-		}
-
-	.color-id-75 {
-		background-color: rgb(88, 71, 23);
-		}
-
-	.color-id-76 {
-		background-color: rgb(91, 73, 19);
-		}
-
-	.color-id-77 {
-		background-color: rgb(249, 223, 205);
-		}
-
-	.color-id-78 {
-		background-color: rgb(248, 224, 176);
-		}
-
-	.color-id-79 {
-		background-color: rgb(249, 210, 125);
-		}
-
-	.color-id-80 {
-		background-color: rgb(254, 186, 7);
-		}
-
-	.color-id-81 {
-		background-color: rgb(243, 191, 76);
-		}
-
-	.color-id-82 {
-		background-color: rgb(248, 188, 49);
-		}
-
-	.color-id-83 {
-		background-color: rgb(226, 193, 124);
-		}
-
-	.color-id-84 {
-		background-color: rgb(229, 183, 81);
-		}
-
-	.color-id-85 {
-		background-color: rgb(234, 173, 26);
-		}
-
-	.color-id-86 {
-		background-color: rgb(214, 160, 29);
-		}
-
-	.color-id-87 {
-		background-color: rgb(180, 169, 146);
-		}
-
-	.color-id-88 {
-		background-color: rgb(183, 139, 38);
-		}
-
-	.color-id-89 {
-		background-color: rgb(130, 107, 72);
-		}
-
-	.color-id-90 {
-		background-color: rgb(128, 99, 50);
-		}
-
-	.color-id-91 {
-		background-color: rgb(129, 95, 37);
-		}
-
-	.color-id-92 {
-		background-color: rgb(131, 94, 29);
-		}
-
-	.color-id-93 {
-		background-color: rgb(79, 64, 50);
-		}
-
-	.color-id-94 {
-		background-color: rgb(80, 62, 42);
-		}
-
-	.color-id-95 {
-		background-color: rgb(81, 60, 32);
-		}
-
-	.color-id-96 {
-		background-color: rgb(83, 60, 27);
-		}
-
-	.color-id-97 {
-		background-color: rgb(85, 59, 24);
-		}
-
-	.color-id-98 {
-		background-color: rgb(251, 242, 227);
-		}
-
-	.color-id-99 {
-		background-color: rgb(249, 232, 208);
-		}
-
-	.color-id-100 {
-		background-color: rgb(249, 203, 139);
-		}
-
-	.color-id-101 {
-		background-color: rgb(251, 185, 87);
-		}
-
-	.color-id-102 {
-		background-color: rgb(255, 166, 15);
-		}
-
-	.color-id-103 {
-		background-color: rgb(244, 168, 58);
-		}
-
-	.color-id-104 {
-		background-color: rgb(227, 189, 141);
-		}
-
-	.color-id-105 {
-		background-color: rgb(231, 162, 63);
-		}
-
-	.color-id-106 {
-		background-color: rgb(218, 164, 90);
-		}
-
-	.color-id-107 {
-		background-color: rgb(222, 158, 68);
-		}
-
-	.color-id-108 {
-		background-color: rgb(220, 145, 35);
-		}
-
-	.color-id-109 {
-		background-color: rgb(192, 147, 81);
-		}
-
-	.color-id-110 {
-		background-color: rgb(151, 132, 108);
-		}
-
-	.color-id-111 {
-		background-color: rgb(152, 101, 36);
-		}
-
-	.color-id-112 {
-		background-color: rgb(102, 70, 42);
-		}
-
-	.color-id-113 {
-		background-color: rgb(93, 61, 33);
-		}
-
-	.color-id-114 {
-		background-color: rgb(92, 55, 25);
-		}
-
-	.color-id-115 {
-		background-color: rgb(251, 236, 222);
-		}
-
-	.color-id-116 {
-		background-color: rgb(248, 179, 127);
-		}
-
-	.color-id-117 {
-		background-color: rgb(249, 125, 28);
-		}
-
-	.color-id-118 {
-		background-color: rgb(250, 126, 35);
-		}
-
-	.color-id-119 {
-		background-color: rgb(247, 205, 188);
-		}
-
-	.color-id-120 {
-		background-color: rgb(246, 206, 193);
-		}
-
-	.color-id-121 {
-		background-color: rgb(240, 148, 93);
-		}
-
-	.color-id-122 {
-		background-color: rgb(240, 173, 160);
-		}
-
-	.color-id-123 {
-		background-color: rgb(238, 170, 156);
-		}
-
-	.color-id-124 {
-		background-color: rgb(238, 160, 140);
-		}
-
-	.color-id-125 {
-		background-color: rgb(234, 137, 88);
-		}
-
-	.color-id-126 {
-		background-color: rgb(242, 118, 53);
-		}
-
-	.color-id-127 {
-		background-color: rgb(248, 107, 29);
-		}
-
-	.color-id-128 {
-		background-color: rgb(239, 111, 72);
-		}
-
-	.color-id-129 {
-		background-color: rgb(239, 99, 43);
-		}
-
-	.color-id-130 {
-		background-color: rgb(241, 68, 29);
-		}
-
-	.color-id-131 {
-		background-color: rgb(240, 75, 34);
-		}
-
-	.color-id-132 {
-		background-color: rgb(242, 72, 27);
-		}
-
-	.color-id-133 {
-		background-color: rgb(243, 71, 24);
-		}
-
-	.color-id-134 {
-		background-color: rgb(244, 62, 6);
-		}
-
-	.color-id-135 {
-		background-color: rgb(237, 81, 38);
-		}
-
-	.color-id-136 {
-		background-color: rgb(240, 156, 90);
-		}
-
-	.color-id-137 {
-		background-color: rgb(242, 123, 31);
-		}
-
-	.color-id-138 {
-		background-color: rgb(217, 145, 86);
-		}
-
-	.color-id-139 {
-		background-color: rgb(219, 133, 64);
-		}
-
-	.color-id-140 {
-		background-color: rgb(222, 118, 34);
-		}
-
-	.color-id-141 {
-		background-color: rgb(193, 178, 163);
-		}
-
-	.color-id-142 {
-		background-color: rgb(190, 126, 74);
-		}
-
-	.color-id-143 {
-		background-color: rgb(193, 101, 26);
-		}
-
-	.color-id-144 {
-		background-color: rgb(145, 128, 114);
-		}
-
-	.color-id-145 {
-		background-color: rgb(154, 136, 120);
-		}
-
-	.color-id-146 {
-		background-color: rgb(148, 88, 51);
-		}
-
-	.color-id-147 {
-		background-color: rgb(150, 77, 34);
-		}
-
-	.color-id-148 {
-		background-color: rgb(149, 68, 22);
-		}
-
-	.color-id-149 {
-		background-color: rgb(98, 73, 65);
-		}
-
-	.color-id-150 {
-		background-color: rgb(100, 72, 61);
-		}
-
-	.color-id-151 {
-		background-color: rgb(113, 54, 29);
-		}
-
-	.color-id-152 {
-		background-color: rgb(117, 49, 23);
-		}
-
-	.color-id-153 {
-		background-color: rgb(115, 46, 18);
-		}
-
-	.color-id-154 {
-		background-color: rgb(252, 99, 21);
-		}
-
-	.color-id-155 {
-		background-color: rgb(232, 180, 154);
-		}
-
-	.color-id-156 {
-		background-color: rgb(228, 104, 40);
-		}
-
-	.color-id-157 {
-		background-color: rgb(216, 89, 22);
-		}
-
-	.color-id-158 {
-		background-color: rgb(183, 160, 145);
-		}
-
-	.color-id-159 {
-		background-color: rgb(183, 81, 29);
-		}
-
-	.color-id-160 {
-		background-color: rgb(139, 97, 77);
-		}
-
-	.color-id-161 {
-		background-color: rgb(140, 75, 49);
-		}
-
-	.color-id-162 {
-		background-color: rgb(135, 61, 36);
-		}
-
-	.color-id-163 {
-		background-color: rgb(136, 58, 30);
-		}
-
-	.color-id-164 {
-		background-color: rgb(91, 66, 58);
-		}
-
-	.color-id-165 {
-		background-color: rgb(96, 61, 48);
-		}
-
-	.color-id-166 {
-		background-color: rgb(103, 52, 36);
-		}
-
-	.color-id-167 {
-		background-color: rgb(101, 43, 28);
-		}
-
-	.color-id-168 {
-		background-color: rgb(105, 42, 27);
-		}
-
-	.color-id-169 {
-		background-color: rgb(251, 153, 104);
-		}
-
-	.color-id-170 {
-		background-color: rgb(252, 121, 48);
-		}
-
-	.color-id-171 {
-		background-color: rgb(237, 195, 174);
-		}
-
-	.color-id-172 {
-		background-color: rgb(225, 103, 35);
-		}
-
-	.color-id-173 {
-		background-color: rgb(212, 196, 183);
-		}
-
-	.color-id-174 {
-		background-color: rgb(207, 117, 67);
-		}
-
-	.color-id-175 {
-		background-color: rgb(205, 98, 39);
-		}
-
-	.color-id-176 {
-		background-color: rgb(170, 106, 76);
-		}
-
-	.color-id-177 {
-		background-color: rgb(166, 82, 44);
-		}
-
-	.color-id-178 {
-		background-color: rgb(119, 61, 49);
-		}
-
-	.color-id-179 {
-		background-color: rgb(72, 51, 50);
-		}
-
-	.color-id-180 {
-		background-color: rgb(175, 46, 43);
-		}
-
-	.color-id-181 {
-		background-color: rgb(72, 37, 34);
-		}
-
-	.color-id-182 {
-		background-color: rgb(72, 30, 28);
-		}
-
-	.color-id-183 {
-		background-color: rgb(251, 238, 226);
-		}
-
-	.color-id-184 {
-		background-color: rgb(246, 220, 206);
-		}
-
-	.color-id-185 {
-		background-color: rgb(247, 207, 186);
-		}
-
-	.color-id-186 {
-		background-color: rgb(246, 173, 143);
-		}
-
-	.color-id-187 {
-		background-color: rgb(246, 140, 96);
-		}
-
-	.color-id-188 {
-		background-color: rgb(249, 114, 61);
-		}
-
-	.color-id-189 {
-		background-color: rgb(250, 93, 25);
-		}
-
-	.color-id-190 {
-		background-color: rgb(238, 128, 85);
-		}
-
-	.color-id-191 {
-		background-color: rgb(207, 72, 19);
-		}
-
-	.color-id-192 {
-		background-color: rgb(184, 148, 133);
-		}
-
-	.color-id-193 {
-		background-color: rgb(177, 75, 40);
-		}
-
-	.color-id-194 {
-		background-color: rgb(134, 48, 32);
-		}
-
-	.color-id-195 {
-		background-color: rgb(134, 38, 23);
-		}
-
-	.color-id-196 {
-		background-color: rgb(89, 38, 32);
-		}
-
-	.color-id-197 {
-		background-color: rgb(90, 31, 27);
-		}
-
-	.color-id-198 {
-		background-color: rgb(92, 30, 25);
-		}
-
-	.color-id-199 {
-		background-color: rgb(244, 199, 186);
-		}
-
-	.color-id-200 {
-		background-color: rgb(241, 118, 102);
-		}
-
-	.color-id-201 {
-		background-color: rgb(241, 86, 66);
-		}
-
-	.color-id-202 {
-		background-color: rgb(245, 57, 28);
-		}
-
-	.color-id-203 {
-		background-color: rgb(242, 90, 71);
-		}
-
-	.color-id-204 {
-		background-color: rgb(243, 59, 31);
-		}
-
-	.color-id-205 {
-		background-color: rgb(242, 185, 178);
-		}
-
-	.color-id-206 {
-		background-color: rgb(241, 151, 144);
-		}
-
-	.color-id-207 {
-		background-color: rgb(240, 90, 70);
-		}
-
-	.color-id-208 {
-		background-color: rgb(242, 62, 35);
-		}
-
-	.color-id-209 {
-		background-color: rgb(242, 202, 201);
-		}
-
-	.color-id-210 {
-		background-color: rgb(239, 175, 173);
-		}
-
-	.color-id-211 {
-		background-color: rgb(241, 144, 140);
-		}
-
-	.color-id-212 {
-		background-color: rgb(240, 63, 36);
-		}
-
-	.color-id-213 {
-		background-color: rgb(240, 161, 168);
-		}
-
-	.color-id-214 {
-		background-color: rgb(241, 147, 156);
-		}
-
-	.color-id-215 {
-		background-color: rgb(240, 124, 130);
-		}
-
-	.color-id-216 {
-		background-color: rgb(240, 74, 58);
-		}
-
-	.color-id-217 {
-		background-color: rgb(241, 60, 34);
-		}
-
-	.color-id-218 {
-		background-color: rgb(231, 124, 142);
-		}
-
-	.color-id-219 {
-		background-color: rgb(237, 90, 101);
-		}
-
-	.color-id-220 {
-		background-color: rgb(237, 72, 69);
-		}
-
-	.color-id-221 {
-		background-color: rgb(237, 59, 47);
-		}
-
-	.color-id-222 {
-		background-color: rgb(237, 51, 33);
-		}
-
-	.color-id-223 {
-		background-color: rgb(238, 72, 102);
-		}
-
-	.color-id-224 {
-		background-color: rgb(238, 72, 99);
-		}
-
-	.color-id-225 {
-		background-color: rgb(239, 71, 93);
-		}
-
-	.color-id-226 {
-		background-color: rgb(238, 63, 77);
-		}
-
-	.color-id-227 {
-		background-color: rgb(237, 51, 51);
-		}
-
-	.color-id-228 {
-		background-color: rgb(236, 43, 36);
-		}
-
-	.color-id-229 {
-		background-color: rgb(235, 38, 26);
-		}
-
-	.color-id-230 {
-		background-color: rgb(222, 42, 24);
-		}
-
-	.color-id-231 {
-		background-color: rgb(212, 37, 23);
-		}
-
-	.color-id-232 {
-		background-color: rgb(171, 55, 47);
-		}
-
-	.color-id-233 {
-		background-color: rgb(172, 31, 24);
-		}
-
-	.color-id-234 {
-		background-color: rgb(93, 49, 49);
-		}
-
-	.color-id-235 {
-		background-color: rgb(92, 34, 35);
-		}
-
-	.color-id-236 {
-		background-color: rgb(90, 25, 27);
-		}
-
-	.color-id-237 {
-		background-color: rgb(90, 18, 22);
-		}
-
-	.color-id-238 {
-		background-color: rgb(238, 162, 164);
-		}
-
-	.color-id-239 {
-		background-color: rgb(237, 85, 106);
-		}
-
-	.color-id-240 {
-		background-color: rgb(240, 55, 82);
-		}
-
-	.color-id-241 {
-		background-color: rgb(192, 72, 81);
-		}
-
-	.color-id-242 {
-		background-color: rgb(192, 44, 56);
-		}
-
-	.color-id-243 {
-		background-color: rgb(167, 83, 90);
-		}
-
-	.color-id-244 {
-		background-color: rgb(124, 24, 35);
-		}
-
-	.color-id-245 {
-		background-color: rgb(76, 31, 36);
-		}
-
-	.color-id-246 {
-		background-color: rgb(77, 16, 24);
-		}
-
-	.color-id-247 {
-		background-color: rgb(238, 39, 70);
-		}
-
-	.color-id-248 {
-		background-color: rgb(222, 28, 49);
-		}
-
-	.color-id-249 {
-		background-color: rgb(209, 26, 45);
-		}
-
-	.color-id-250 {
-		background-color: rgb(196, 90, 101);
-		}
-
-	.color-id-251 {
-		background-color: rgb(194, 31, 48);
-		}
-
-	.color-id-252 {
-		background-color: rgb(166, 27, 41);
-		}
-
-	.color-id-253 {
-		background-color: rgb(137, 78, 84);
-		}
-
-	.color-id-254 {
-		background-color: rgb(130, 32, 43);
-		}
-
-	.color-id-255 {
-		background-color: rgb(130, 17, 31);
-		}
-
-	.color-id-256 {
-		background-color: rgb(84, 30, 36);
-		}
-
-	.color-id-257 {
-		background-color: rgb(80, 10, 22);
-		}
-
-	.color-id-258 {
-		background-color: rgb(248, 235, 230);
-		}
-
-	.color-id-259 {
-		background-color: rgb(236, 118, 150);
-		}
-
-	.color-id-260 {
-		background-color: rgb(239, 52, 115);
-		}
-
-	.color-id-261 {
-		background-color: rgb(234, 114, 147);
-		}
-
-	.color-id-262 {
-		background-color: rgb(236, 155, 173);
-		}
-
-	.color-id-263 {
-		background-color: rgb(235, 80, 126);
-		}
-
-	.color-id-264 {
-		background-color: rgb(237, 47, 106);
-		}
-
-	.color-id-265 {
-		background-color: rgb(238, 184, 195);
-		}
-
-	.color-id-266 {
-		background-color: rgb(234, 81, 127);
-		}
-
-	.color-id-267 {
-		background-color: rgb(241, 196, 205);
-		}
-
-	.color-id-268 {
-		background-color: rgb(236, 138, 164);
-		}
-
-	.color-id-269 {
-		background-color: rgb(206, 87, 109);
-		}
-
-	.color-id-270 {
-		background-color: rgb(237, 157, 178);
-		}
-
-	.color-id-271 {
-		background-color: rgb(239, 130, 160);
-		}
-
-	.color-id-272 {
-		background-color: rgb(235, 60, 112);
-		}
-
-	.color-id-273 {
-		background-color: rgb(236, 44, 100);
-		}
-
-	.color-id-274 {
-		background-color: rgb(227, 180, 184);
-		}
-
-	.color-id-275 {
-		background-color: rgb(204, 22, 58);
-		}
-
-	.color-id-276 {
-		background-color: rgb(194, 124, 136);
-		}
-
-	.color-id-277 {
-		background-color: rgb(191, 53, 83);
-		}
-
-	.color-id-278 {
-		background-color: rgb(115, 87, 92);
-		}
-
-	.color-id-279 {
-		background-color: rgb(98, 22, 36);
-		}
-
-	.color-id-280 {
-		background-color: rgb(99, 7, 28);
-		}
-
-	.color-id-281 {
-		background-color: rgb(54, 40, 43);
-		}
-
-	.color-id-282 {
-		background-color: rgb(48, 22, 28);
-		}
-
-	.color-id-283 {
-		background-color: rgb(43, 18, 22);
-		}
-
-	.color-id-284 {
-		background-color: rgb(45, 12, 19);
-		}
-
-	.color-id-285 {
-		background-color: rgb(206, 94, 138);
-		}
-
-	.color-id-286 {
-		background-color: rgb(236, 78, 138);
-		}
-
-	.color-id-287 {
-		background-color: rgb(238, 44, 121);
-		}
-
-	.color-id-288 {
-		background-color: rgb(149, 28, 72);
-		}
-
-	.color-id-289 {
-		background-color: rgb(98, 29, 52);
-		}
-
-	.color-id-290 {
-		background-color: rgb(98, 16, 46);
-		}
-
-	.color-id-291 {
-		background-color: rgb(56, 33, 41);
-		}
-
-	.color-id-292 {
-		background-color: rgb(56, 25, 36);
-		}
-
-	.color-id-293 {
-		background-color: rgb(51, 20, 30);
-		}
-
-	.color-id-294 {
-		background-color: rgb(49, 15, 27);
-		}
-
-	.color-id-295 {
-		background-color: rgb(238, 166, 183);
-		}
-
-	.color-id-296 {
-		background-color: rgb(239, 73, 139);
-		}
-
-	.color-id-297 {
-		background-color: rgb(222, 120, 151);
-		}
-
-	.color-id-298 {
-		background-color: rgb(222, 63, 124);
-		}
-
-	.color-id-299 {
-		background-color: rgb(209, 60, 116);
-		}
-
-	.color-id-300 {
-		background-color: rgb(197, 112, 139);
-		}
-
-	.color-id-301 {
-		background-color: rgb(168, 69, 107);
-		}
-
-	.color-id-302 {
-		background-color: rgb(75, 30, 47);
-		}
-
-	.color-id-303 {
-		background-color: rgb(70, 22, 41);
-		}
-
-	.color-id-304 {
-		background-color: rgb(68, 14, 37);
-		}
-
-	.color-id-305 {
-		background-color: rgb(240, 201, 207);
-		}
-
-	.color-id-306 {
-		background-color: rgb(235, 160, 179);
-		}
-
-	.color-id-307 {
-		background-color: rgb(236, 45, 122);
-		}
-
-	.color-id-308 {
-		background-color: rgb(225, 108, 150);
-		}
-
-	.color-id-309 {
-		background-color: rgb(237, 227, 231);
-		}
-
-	.color-id-310 {
-		background-color: rgb(233, 215, 223);
-		}
-
-	.color-id-311 {
-		background-color: rgb(210, 86, 140);
-		}
-
-	.color-id-312 {
-		background-color: rgb(210, 53, 125);
-		}
-
-	.color-id-313 {
-		background-color: rgb(209, 194, 211);
-		}
-
-	.color-id-314 {
-		background-color: rgb(200, 173, 196);
-		}
-
-	.color-id-315 {
-		background-color: rgb(192, 142, 175);
-		}
-
-	.color-id-316 {
-		background-color: rgb(186, 47, 123);
-		}
-
-	.color-id-317 {
-		background-color: rgb(128, 118, 163);
-		}
-
-	.color-id-318 {
-		background-color: rgb(128, 109, 158);
-		}
-
-	.color-id-319 {
-		background-color: rgb(129, 92, 148);
-		}
-
-	.color-id-320 {
-		background-color: rgb(129, 60, 133);
-		}
-
-	.color-id-321 {
-		background-color: rgb(126, 22, 113);
-		}
-
-	.color-id-322 {
-		background-color: rgb(233, 204, 211);
-		}
-
-	.color-id-323 {
-		background-color: rgb(210, 118, 163);
-		}
-
-	.color-id-324 {
-		background-color: rgb(204, 85, 149);
-		}
-
-	.color-id-325 {
-		background-color: rgb(230, 210, 213);
-		}
-
-	.color-id-326 {
-		background-color: rgb(195, 86, 145);
-		}
-
-	.color-id-327 {
-		background-color: rgb(192, 111, 152);
-		}
-
-	.color-id-328 {
-		background-color: rgb(189, 174, 173);
-		}
-
-	.color-id-329 {
-		background-color: rgb(181, 152, 161);
-		}
-
-	.color-id-330 {
-		background-color: rgb(155, 30, 100);
-		}
-
-	.color-id-331 {
-		background-color: rgb(133, 109, 114);
-		}
-
-	.color-id-332 {
-		background-color: rgb(79, 56, 62);
-		}
-
-	.color-id-333 {
-		background-color: rgb(72, 41, 54);
-		}
-
-	.color-id-334 {
-		background-color: rgb(242, 231, 229);
-		}
-
-	.color-id-335 {
-		background-color: rgb(224, 200, 209);
-		}
-
-	.color-id-336 {
-		background-color: rgb(188, 132, 168);
-		}
-
-	.color-id-337 {
-		background-color: rgb(173, 101, 152);
-		}
-
-	.color-id-338 {
-		background-color: rgb(163, 92, 143);
-		}
-
-	.color-id-339 {
-		background-color: rgb(152, 54, 128);
-		}
-
-	.color-id-340 {
-		background-color: rgb(139, 38, 113);
-		}
-
-	.color-id-341 {
-		background-color: rgb(137, 66, 118);
-		}
-
-	.color-id-342 {
-		background-color: rgb(126, 32, 101);
-		}
-
-	.color-id-343 {
-		background-color: rgb(104, 23, 82);
-		}
-
-	.color-id-344 {
-		background-color: rgb(93, 63, 81);
-		}
-
-	.color-id-345 {
-		background-color: rgb(78, 42, 64);
-		}
-
-	.color-id-346 {
-		background-color: rgb(65, 28, 53);
-		}
-
-	.color-id-347 {
-		background-color: rgb(54, 41, 47);
-		}
-
-	.color-id-348 {
-		background-color: rgb(30, 19, 29);
-		}
-
-	.color-id-349 {
-		background-color: rgb(28, 13, 26);
-		}
-
-	.color-id-350 {
-		background-color: rgb(241, 240, 237);
-		}
-
-	.color-id-351 {
-		background-color: rgb(226, 225, 228);
-		}
-
-	.color-id-352 {
-		background-color: rgb(204, 204, 214);
-		}
-
-	.color-id-353 {
-		background-color: rgb(167, 168, 189);
-		}
-
-	.color-id-354 {
-		background-color: rgb(97, 100, 159);
-		}
-
-	.color-id-355 {
-		background-color: rgb(116, 117, 155);
-		}
-
-	.color-id-356 {
-		background-color: rgb(207, 204, 201);
-		}
-
-	.color-id-357 {
-		background-color: rgb(82, 82, 136);
-		}
-
-	.color-id-358 {
-		background-color: rgb(46, 49, 124);
-		}
-
-	.color-id-359 {
-		background-color: rgb(122, 115, 116);
-		}
-
-	.color-id-360 {
-		background-color: rgb(48, 47, 75);
-		}
-
-	.color-id-361 {
-		background-color: rgb(62, 56, 65);
-		}
-
-	.color-id-362 {
-		background-color: rgb(50, 47, 59);
-		}
-
-	.color-id-363 {
-		background-color: rgb(34, 32, 46);
-		}
-
-	.color-id-364 {
-		background-color: rgb(31, 32, 64);
-		}
-
-	.color-id-365 {
-		background-color: rgb(19, 17, 36);
-		}
-
-	.color-id-366 {
-		background-color: rgb(39, 117, 182);
-		}
-
-	.color-id-367 {
-		background-color: rgb(36, 116, 181);
-		}
-
-	.color-id-368 {
-		background-color: rgb(208, 223, 230);
-		}
-
-	.color-id-369 {
-		background-color: rgb(147, 181, 207);
-		}
-
-	.color-id-370 {
-		background-color: rgb(97, 154, 195);
-		}
-
-	.color-id-371 {
-		background-color: rgb(35, 118, 183);
-		}
-
-	.color-id-372 {
-		background-color: rgb(86, 152, 195);
-		}
-
-	.color-id-373 {
-		background-color: rgb(33, 119, 184);
-		}
-
-	.color-id-374 {
-		background-color: rgb(176, 213, 223);
-		}
-
-	.color-id-375 {
-		background-color: rgb(138, 188, 209);
-		}
-
-	.color-id-376 {
-		background-color: rgb(102, 169, 201);
-		}
-
-	.color-id-377 {
-		background-color: rgb(41, 131, 187);
-		}
-
-	.color-id-378 {
-		background-color: rgb(23, 114, 180);
-		}
-
-	.color-id-379 {
-		background-color: rgb(99, 187, 208);
-		}
-
-	.color-id-380 {
-		background-color: rgb(92, 179, 204);
-		}
-
-	.color-id-381 {
-		background-color: rgb(36, 134, 185);
-		}
-
-	.color-id-382 {
-		background-color: rgb(22, 119, 179);
-		}
-
-	.color-id-383 {
-		background-color: rgb(18, 107, 174);
-		}
-
-	.color-id-384 {
-		background-color: rgb(34, 162, 195);
-		}
-
-	.color-id-385 {
-		background-color: rgb(26, 148, 188);
-		}
-
-	.color-id-386 {
-		background-color: rgb(21, 139, 184);
-		}
-
-	.color-id-387 {
-		background-color: rgb(17, 119, 176);
-		}
-
-	.color-id-388 {
-		background-color: rgb(15, 89, 164);
-		}
-
-	.color-id-389 {
-		background-color: rgb(43, 115, 175);
-		}
-
-	.color-id-390 {
-		background-color: rgb(205, 209, 211);
-		}
-
-	.color-id-391 {
-		background-color: rgb(49, 112, 167);
-		}
-
-	.color-id-392 {
-		background-color: rgb(94, 97, 109);
-		}
-
-	.color-id-393 {
-		background-color: rgb(71, 81, 100);
-		}
-
-	.color-id-394 {
-		background-color: rgb(255, 254, 250);
-		}
-
-	.color-id-395 {
-		background-color: rgb(53, 51, 60);
-		}
-
-	.color-id-396 {
-		background-color: rgb(15, 20, 35);
-		}
-
-	.color-id-397 {
-		background-color: rgb(186, 204, 217);
-		}
-
-	.color-id-398 {
-		background-color: rgb(143, 178, 201);
-		}
-
-	.color-id-399 {
-		background-color: rgb(22, 97, 171);
-		}
-
-	.color-id-400 {
-		background-color: rgb(196, 203, 207);
-		}
-
-	.color-id-401 {
-		background-color: rgb(21, 85, 154);
-		}
-
-	.color-id-402 {
-		background-color: rgb(78, 124, 161);
-		}
-
-	.color-id-403 {
-		background-color: rgb(52, 108, 156);
-		}
-
-	.color-id-404 {
-		background-color: rgb(47, 47, 53);
-		}
-
-	.color-id-405 {
-		background-color: rgb(45, 46, 54);
-		}
-
-	.color-id-406 {
-		background-color: rgb(19, 24, 36);
-		}
-
-	.color-id-407 {
-		background-color: rgb(216, 227, 231);
-		}
-
-	.color-id-408 {
-		background-color: rgb(195, 215, 223);
-		}
-
-	.color-id-409 {
-		background-color: rgb(47, 144, 185);
-		}
-
-	.color-id-410 {
-		background-color: rgb(23, 129, 181);
-		}
-
-	.color-id-411 {
-		background-color: rgb(199, 210, 212);
-		}
-
-	.color-id-412 {
-		background-color: rgb(17, 101, 154);
-		}
-
-	.color-id-413 {
-		background-color: rgb(192, 196, 195);
-		}
-
-	.color-id-414 {
-		background-color: rgb(178, 187, 190);
-		}
-
-	.color-id-415 {
-		background-color: rgb(94, 121, 135);
-		}
-
-	.color-id-416 {
-		background-color: rgb(20, 74, 116);
-		}
-
-	.color-id-417 {
-		background-color: rgb(116, 120, 122);
-		}
-
-	.color-id-418 {
-		background-color: rgb(73, 92, 105);
-		}
-
-	.color-id-419 {
-		background-color: rgb(71, 72, 76);
-		}
-
-	.color-id-420 {
-		background-color: rgb(43, 51, 62);
-		}
-
-	.color-id-421 {
-		background-color: rgb(28, 41, 56);
-		}
-
-	.color-id-422 {
-		background-color: rgb(20, 35, 52);
-		}
-
-	.color-id-423 {
-		background-color: rgb(16, 31, 48);
-		}
-
-	.color-id-424 {
-		background-color: rgb(238, 247, 242);
-		}
-
-	.color-id-425 {
-		background-color: rgb(198, 230, 232);
-		}
-
-	.color-id-426 {
-		background-color: rgb(147, 213, 220);
-		}
-
-	.color-id-427 {
-		background-color: rgb(81, 196, 211);
-		}
-
-	.color-id-428 {
-		background-color: rgb(41, 183, 203);
-		}
-
-	.color-id-429 {
-		background-color: rgb(14, 176, 201);
-		}
-
-	.color-id-430 {
-		background-color: rgb(16, 174, 194);
-		}
-
-	.color-id-431 {
-		background-color: rgb(87, 195, 194);
-		}
-
-	.color-id-432 {
-		background-color: rgb(185, 222, 201);
-		}
-
-	.color-id-433 {
-		background-color: rgb(131, 203, 172);
-		}
-
-	.color-id-434 {
-		background-color: rgb(18, 170, 156);
-		}
-
-	.color-id-435 {
-		background-color: rgb(102, 193, 140);
-		}
-
-	.color-id-436 {
-		background-color: rgb(93, 190, 138);
-		}
-
-	.color-id-437 {
-		background-color: rgb(85, 187, 138);
-		}
-
-	.color-id-438 {
-		background-color: rgb(69, 183, 135);
-		}
-
-	.color-id-439 {
-		background-color: rgb(43, 174, 133);
-		}
-
-	.color-id-440 {
-		background-color: rgb(27, 167, 132);
-		}
-
-	.color-id-441 {
-		background-color: rgb(18, 161, 130);
-		}
-
-	.color-id-442 {
-		background-color: rgb(196, 215, 214);
-		}
-
-	.color-id-443 {
-		background-color: rgb(30, 158, 179);
-		}
-
-	.color-id-444 {
-		background-color: rgb(15, 149, 176);
-		}
-
-	.color-id-445 {
-		background-color: rgb(20, 145, 168);
-		}
-
-	.color-id-446 {
-		background-color: rgb(124, 171, 177);
-		}
-
-	.color-id-447 {
-		background-color: rgb(164, 172, 167);
-		}
-
-	.color-id-448 {
-		background-color: rgb(134, 157, 157);
-		}
-
-	.color-id-449 {
-		background-color: rgb(100, 142, 147);
-		}
-
-	.color-id-450 {
-		background-color: rgb(59, 129, 140);
-		}
-
-	.color-id-451 {
-		background-color: rgb(18, 110, 130);
-		}
-
-	.color-id-452 {
-		background-color: rgb(115, 124, 123);
-		}
-
-	.color-id-453 {
-		background-color: rgb(97, 113, 114);
-		}
-
-	.color-id-454 {
-		background-color: rgb(19, 72, 87);
-		}
-
-	.color-id-455 {
-		background-color: rgb(71, 75, 76);
-		}
-
-	.color-id-456 {
-		background-color: rgb(33, 55, 61);
-		}
-
-	.color-id-457 {
-		background-color: rgb(19, 44, 51);
-		}
-
-	.color-id-458 {
-		background-color: rgb(164, 202, 182);
-		}
-
-	.color-id-459 {
-		background-color: rgb(44, 150, 120);
-		}
-
-	.color-id-460 {
-		background-color: rgb(154, 190, 175);
-		}
-
-	.color-id-461 {
-		background-color: rgb(105, 167, 148);
-		}
-
-	.color-id-462 {
-		background-color: rgb(146, 179, 165);
-		}
-
-	.color-id-463 {
-		background-color: rgb(36, 128, 103);
-		}
-
-	.color-id-464 {
-		background-color: rgb(66, 134, 117);
-		}
-
-	.color-id-465 {
-		background-color: rgb(159, 163, 154);
-		}
-
-	.color-id-466 {
-		background-color: rgb(138, 152, 142);
-		}
-
-	.color-id-467 {
-		background-color: rgb(112, 136, 125);
-		}
-
-	.color-id-468 {
-		background-color: rgb(73, 117, 104);
-		}
-
-	.color-id-469 {
-		background-color: rgb(93, 101, 95);
-		}
-
-	.color-id-470 {
-		background-color: rgb(49, 74, 67);
-		}
-
-	.color-id-471 {
-		background-color: rgb(34, 62, 54);
-		}
-
-	.color-id-472 {
-		background-color: rgb(26, 59, 50);
-		}
-
-	.color-id-473 {
-		background-color: rgb(54, 52, 51);
-		}
-
-	.color-id-474 {
-		background-color: rgb(31, 38, 35);
-		}
-
-	.color-id-475 {
-		background-color: rgb(20, 30, 27);
-		}
-
-	.color-id-476 {
-		background-color: rgb(198, 223, 200);
-		}
-
-	.color-id-477 {
-		background-color: rgb(158, 204, 171);
-		}
-
-	.color-id-478 {
-		background-color: rgb(104, 184, 142);
-		}
-
-	.color-id-479 {
-		background-color: rgb(32, 161, 98);
-		}
-
-	.color-id-480 {
-		background-color: rgb(97, 172, 133);
-		}
-
-	.color-id-481 {
-		background-color: rgb(64, 160, 112);
-		}
-
-	.color-id-482 {
-		background-color: rgb(34, 148, 83);
-		}
-
-	.color-id-483 {
-		background-color: rgb(202, 211, 195);
-		}
-
-	.color-id-484 {
-		background-color: rgb(60, 149, 102);
-		}
-
-	.color-id-485 {
-		background-color: rgb(32, 137, 77);
-		}
-
-	.color-id-486 {
-		background-color: rgb(131, 167, 141);
-		}
-
-	.color-id-487 {
-		background-color: rgb(87, 149, 114);
-		}
-
-	.color-id-488 {
-		background-color: rgb(32, 127, 76);
-		}
-
-	.color-id-489 {
-		background-color: rgb(110, 139, 116);
-		}
-
-	.color-id-490 {
-		background-color: rgb(26, 104, 64);
-		}
-
-	.color-id-491 {
-		background-color: rgb(94, 102, 91);
-		}
-
-	.color-id-492 {
-		background-color: rgb(72, 91, 77);
-		}
-
-	.color-id-493 {
-		background-color: rgb(57, 55, 51);
-		}
-
-	.color-id-494 {
-		background-color: rgb(55, 56, 52);
-		}
-
-	.color-id-495 {
-		background-color: rgb(43, 49, 44);
-		}
-
-	.color-id-496 {
-		background-color: rgb(21, 35, 27);
-		}
-
-	.color-id-497 {
-		background-color: rgb(240, 245, 229);
-		}
-
-	.color-id-498 {
-		background-color: rgb(223, 236, 213);
-		}
-
-	.color-id-499 {
-		background-color: rgb(173, 213, 162);
-		}
-
-	.color-id-500 {
-		background-color: rgb(65, 179, 73);
-		}
-
-	.color-id-501 {
-		background-color: rgb(67, 178, 68);
-		}
-
-	.color-id-502 {
-		background-color: rgb(65, 174, 60);
-		}
-
-	.color-id-503 {
-		background-color: rgb(226, 231, 191);
-		}
-
-	.color-id-504 {
-		background-color: rgb(208, 222, 170);
-		}
-
-	.color-id-505 {
-		background-color: rgb(178, 207, 135);
-		}
-
-	.color-id-506 {
-		background-color: rgb(140, 194, 105);
-		}
-
-	.color-id-507 {
-		background-color: rgb(183, 208, 122);
-		}
-
-	.color-id-508 {
-		background-color: rgb(210, 217, 122);
-		}
-
-	.color-id-509 {
-		background-color: rgb(186, 207, 101);
-		}
-
-	.color-id-510 {
-		background-color: rgb(150, 194, 78);
-		}
-
-	.color-id-511 {
-		background-color: rgb(226, 216, 73);
-		}
-
-	.color-id-512 {
-		background-color: rgb(190, 201, 54);
-		}
-
-	.color-id-513 {
-		background-color: rgb(91, 174, 35);
-		}
-
-	.color-id-514 {
-		background-color: rgb(37, 61, 36);
-		}
-
-	.color-id-515 {
-		background-color: rgb(255, 254, 248);
-		}
-
-	.color-id-516 {
-		background-color: rgb(248, 244, 237);
-		}
-
-	.color-id-517 {
-		background-color: rgb(255, 254, 249);
-		}
-
-	.color-id-518 {
-		background-color: rgb(247, 244, 237);
-		}
-
-	.color-id-519 {
-		background-color: rgb(228, 223, 215);
-		}
-
-	.color-id-520 {
-		background-color: rgb(218, 212, 203);
-		}
-
-	.color-id-521 {
-		background-color: rgb(187, 181, 172);
-		}
-
-	.color-id-522 {
-		background-color: rgb(187, 181, 172);
-		}
-
-	.color-id-523 {
-		background-color: rgb(134, 126, 118);
-		}
-
-	.color-id-524 {
-		background-color: rgb(132, 124, 116);
-		}
-
-	.color-id-525 {
-		background-color: rgb(128, 118, 110);
-		}
-
-	.color-id-526 {
-		background-color: rgb(129, 119, 110);
-		}
-
-}"#;
+.color-id-1 {
+	background-color: rgb(249, 244, 220);
+}
+
+.color-id-2 {
+	background-color: rgb(249, 236, 195);
+}
+
+.color-id-3 {
+	background-color: rgb(248, 223, 114);
+}
+
+.color-id-4 {
+	background-color: rgb(248, 223, 112);
+}
+
+.color-id-5 {
+	background-color: rgb(251, 218, 65);
+}
+
+.color-id-6 {
+	background-color: rgb(254, 215, 26);
+}
+
+.color-id-7 {
+	background-color: rgb(247, 222, 152);
+}
+
+.color-id-8 {
+	background-color: rgb(248, 216, 106);
+}
+
+.color-id-9 {
+	background-color: rgb(252, 211, 55);
+}
+
+.color-id-10 {
+	background-color: rgb(252, 210, 23);
+}
+
+.color-id-11 {
+	background-color: rgb(254, 209, 16);
+}
+
+.color-id-12 {
+	background-color: rgb(246, 222, 173);
+}
+
+.color-id-13 {
+	background-color: rgb(247, 218, 148);
+}
+
+.color-id-14 {
+	background-color: rgb(249, 211, 103);
+}
+
+.color-id-15 {
+	background-color: rgb(251, 205, 49);
+}
+
+.color-id-16 {
+	background-color: rgb(252, 203, 22);
+}
+
+.color-id-17 {
+	background-color: rgb(254, 204, 17);
+}
+
+.color-id-18 {
+	background-color: rgb(251, 200, 47);
+}
+
+.color-id-19 {
+	background-color: rgb(252, 197, 21);
+}
+
+.color-id-20 {
+	background-color: rgb(252, 195, 7);
+}
+
+.color-id-21 {
+	background-color: rgb(248, 195, 135);
+}
+
+.color-id-22 {
+	background-color: rgb(247, 193, 115);
+}
+
+.color-id-23 {
+	background-color: rgb(251, 185, 41);
+}
+
+.color-id-24 {
+	background-color: rgb(251, 182, 18);
+}
+
+.color-id-25 {
+	background-color: rgb(252, 183, 10);
+}
+
+.color-id-26 {
+	background-color: rgb(249, 166, 51);
+}
+
+.color-id-27 {
+	background-color: rgb(251, 164, 20);
+}
+
+.color-id-28 {
+	background-color: rgb(252, 161, 6);
+}
+
+.color-id-29 {
+	background-color: rgb(252, 161, 4);
+}
+
+.color-id-30 {
+	background-color: rgb(252, 140, 35);
+}
+
+.color-id-31 {
+	background-color: rgb(250, 142, 22);
+}
+
+.color-id-32 {
+	background-color: rgb(255, 153, 0);
+}
+
+.color-id-33 {
+	background-color: rgb(251, 139, 5);
+}
+
+.color-id-34 {
+	background-color: rgb(233, 221, 182);
+}
+
+.color-id-35 {
+	background-color: rgb(238, 208, 69);
+}
+
+.color-id-36 {
+	background-color: rgb(242, 206, 43);
+}
+
+.color-id-37 {
+	background-color: rgb(241, 202, 23);
+}
+
+.color-id-38 {
+	background-color: rgb(221, 200, 113);
+}
+
+.color-id-39 {
+	background-color: rgb(223, 194, 67);
+}
+
+.color-id-40 {
+	background-color: rgb(226, 192, 39);
+}
+
+.color-id-41 {
+	background-color: rgb(228, 191, 17);
+}
+
+.color-id-42 {
+	background-color: rgb(210, 180, 44);
+}
+
+.color-id-43 {
+	background-color: rgb(210, 177, 22);
+}
+
+.color-id-44 {
+	background-color: rgb(183, 174, 143);
+}
+
+.color-id-45 {
+	background-color: rgb(173, 158, 85);
+}
+
+.color-id-46 {
+	background-color: rgb(142, 128, 75);
+}
+
+.color-id-47 {
+	background-color: rgb(136, 115, 34);
+}
+
+.color-id-48 {
+	background-color: rgb(134, 112, 24);
+}
+
+.color-id-49 {
+	background-color: rgb(104, 94, 72);
+}
+
+.color-id-50 {
+	background-color: rgb(105, 94, 69);
+}
+
+.color-id-51 {
+	background-color: rgb(100, 88, 34);
+}
+
+.color-id-52 {
+	background-color: rgb(94, 83, 20);
+}
+
+.color-id-53 {
+	background-color: rgb(249, 241, 219);
+}
+
+.color-id-54 {
+	background-color: rgb(248, 232, 193);
+}
+
+.color-id-55 {
+	background-color: rgb(249, 215, 112);
+}
+
+.color-id-56 {
+	background-color: rgb(255, 201, 12);
+}
+
+.color-id-57 {
+	background-color: rgb(242, 230, 206);
+}
+
+.color-id-58 {
+	background-color: rgb(240, 214, 149);
+}
+
+.color-id-59 {
+	background-color: rgb(244, 206, 105);
+}
+
+.color-id-60 {
+	background-color: rgb(246, 196, 48);
+}
+
+.color-id-61 {
+	background-color: rgb(249, 193, 22);
+}
+
+.color-id-62 {
+	background-color: rgb(249, 189, 16);
+}
+
+.color-id-63 {
+	background-color: rgb(229, 211, 170);
+}
+
+.color-id-64 {
+	background-color: rgb(232, 176, 4);
+}
+
+.color-id-65 {
+	background-color: rgb(235, 177, 13);
+}
+
+.color-id-66 {
+	background-color: rgb(217, 164, 14);
+}
+
+.color-id-67 {
+	background-color: rgb(181, 170, 144);
+}
+
+.color-id-68 {
+	background-color: rgb(182, 164, 118);
+}
+
+.color-id-69 {
+	background-color: rgb(183, 141, 18);
+}
+
+.color-id-70 {
+	background-color: rgb(135, 114, 62);
+}
+
+.color-id-71 {
+	background-color: rgb(135, 104, 24);
+}
+
+.color-id-72 {
+	background-color: rgb(138, 105, 19);
+}
+
+.color-id-73 {
+	background-color: rgb(74, 64, 53);
+}
+
+.color-id-74 {
+	background-color: rgb(77, 64, 48);
+}
+
+.color-id-75 {
+	background-color: rgb(88, 71, 23);
+}
+
+.color-id-76 {
+	background-color: rgb(91, 73, 19);
+}
+
+.color-id-77 {
+	background-color: rgb(249, 223, 205);
+}
+
+.color-id-78 {
+	background-color: rgb(248, 224, 176);
+}
+
+.color-id-79 {
+	background-color: rgb(249, 210, 125);
+}
+
+.color-id-80 {
+	background-color: rgb(254, 186, 7);
+}
+
+.color-id-81 {
+	background-color: rgb(243, 191, 76);
+}
+
+.color-id-82 {
+	background-color: rgb(248, 188, 49);
+}
+
+.color-id-83 {
+	background-color: rgb(226, 193, 124);
+}
+
+.color-id-84 {
+	background-color: rgb(229, 183, 81);
+}
+
+.color-id-85 {
+	background-color: rgb(234, 173, 26);
+}
+
+.color-id-86 {
+	background-color: rgb(214, 160, 29);
+}
+
+.color-id-87 {
+	background-color: rgb(180, 169, 146);
+}
+
+.color-id-88 {
+	background-color: rgb(183, 139, 38);
+}
+
+.color-id-89 {
+	background-color: rgb(130, 107, 72);
+}
+
+.color-id-90 {
+	background-color: rgb(128, 99, 50);
+}
+
+.color-id-91 {
+	background-color: rgb(129, 95, 37);
+}
+
+.color-id-92 {
+	background-color: rgb(131, 94, 29);
+}
+
+.color-id-93 {
+	background-color: rgb(79, 64, 50);
+}
+
+.color-id-94 {
+	background-color: rgb(80, 62, 42);
+}
+
+.color-id-95 {
+	background-color: rgb(81, 60, 32);
+}
+
+.color-id-96 {
+	background-color: rgb(83, 60, 27);
+}
+
+.color-id-97 {
+	background-color: rgb(85, 59, 24);
+}
+
+.color-id-98 {
+	background-color: rgb(251, 242, 227);
+}
+
+.color-id-99 {
+	background-color: rgb(249, 232, 208);
+}
+
+.color-id-100 {
+	background-color: rgb(249, 203, 139);
+}
+
+.color-id-101 {
+	background-color: rgb(251, 185, 87);
+}
+
+.color-id-102 {
+	background-color: rgb(255, 166, 15);
+}
+
+.color-id-103 {
+	background-color: rgb(244, 168, 58);
+}
+
+.color-id-104 {
+	background-color: rgb(227, 189, 141);
+}
+
+.color-id-105 {
+	background-color: rgb(231, 162, 63);
+}
+
+.color-id-106 {
+	background-color: rgb(218, 164, 90);
+}
+
+.color-id-107 {
+	background-color: rgb(222, 158, 68);
+}
+
+.color-id-108 {
+	background-color: rgb(220, 145, 35);
+}
+
+.color-id-109 {
+	background-color: rgb(192, 147, 81);
+}
+
+.color-id-110 {
+	background-color: rgb(151, 132, 108);
+}
+
+.color-id-111 {
+	background-color: rgb(152, 101, 36);
+}
+
+.color-id-112 {
+	background-color: rgb(102, 70, 42);
+}
+
+.color-id-113 {
+	background-color: rgb(93, 61, 33);
+}
+
+.color-id-114 {
+	background-color: rgb(92, 55, 25);
+}
+
+.color-id-115 {
+	background-color: rgb(251, 236, 222);
+}
+
+.color-id-116 {
+	background-color: rgb(248, 179, 127);
+}
+
+.color-id-117 {
+	background-color: rgb(249, 125, 28);
+}
+
+.color-id-118 {
+	background-color: rgb(250, 126, 35);
+}
+
+.color-id-119 {
+	background-color: rgb(247, 205, 188);
+}
+
+.color-id-120 {
+	background-color: rgb(246, 206, 193);
+}
+
+.color-id-121 {
+	background-color: rgb(240, 148, 93);
+}
+
+.color-id-122 {
+	background-color: rgb(240, 173, 160);
+}
+
+.color-id-123 {
+	background-color: rgb(238, 170, 156);
+}
+
+.color-id-124 {
+	background-color: rgb(238, 160, 140);
+}
+
+.color-id-125 {
+	background-color: rgb(234, 137, 88);
+}
+
+.color-id-126 {
+	background-color: rgb(242, 118, 53);
+}
+
+.color-id-127 {
+	background-color: rgb(248, 107, 29);
+}
+
+.color-id-128 {
+	background-color: rgb(239, 111, 72);
+}
+
+.color-id-129 {
+	background-color: rgb(239, 99, 43);
+}
+
+.color-id-130 {
+	background-color: rgb(241, 68, 29);
+}
+
+.color-id-131 {
+	background-color: rgb(240, 75, 34);
+}
+
+.color-id-132 {
+	background-color: rgb(242, 72, 27);
+}
+
+.color-id-133 {
+	background-color: rgb(243, 71, 24);
+}
+
+.color-id-134 {
+	background-color: rgb(244, 62, 6);
+}
+
+.color-id-135 {
+	background-color: rgb(237, 81, 38);
+}
+
+.color-id-136 {
+	background-color: rgb(240, 156, 90);
+}
+
+.color-id-137 {
+	background-color: rgb(242, 123, 31);
+}
+
+.color-id-138 {
+	background-color: rgb(217, 145, 86);
+}
+
+.color-id-139 {
+	background-color: rgb(219, 133, 64);
+}
+
+.color-id-140 {
+	background-color: rgb(222, 118, 34);
+}
+
+.color-id-141 {
+	background-color: rgb(193, 178, 163);
+}
+
+.color-id-142 {
+	background-color: rgb(190, 126, 74);
+}
+
+.color-id-143 {
+	background-color: rgb(193, 101, 26);
+}
+
+.color-id-144 {
+	background-color: rgb(145, 128, 114);
+}
+
+.color-id-145 {
+	background-color: rgb(154, 136, 120);
+}
+
+.color-id-146 {
+	background-color: rgb(148, 88, 51);
+}
+
+.color-id-147 {
+	background-color: rgb(150, 77, 34);
+}
+
+.color-id-148 {
+	background-color: rgb(149, 68, 22);
+}
+
+.color-id-149 {
+	background-color: rgb(98, 73, 65);
+}
+
+.color-id-150 {
+	background-color: rgb(100, 72, 61);
+}
+
+.color-id-151 {
+	background-color: rgb(113, 54, 29);
+}
+
+.color-id-152 {
+	background-color: rgb(117, 49, 23);
+}
+
+.color-id-153 {
+	background-color: rgb(115, 46, 18);
+}
+
+.color-id-154 {
+	background-color: rgb(252, 99, 21);
+}
+
+.color-id-155 {
+	background-color: rgb(232, 180, 154);
+}
+
+.color-id-156 {
+	background-color: rgb(228, 104, 40);
+}
+
+.color-id-157 {
+	background-color: rgb(216, 89, 22);
+}
+
+.color-id-158 {
+	background-color: rgb(183, 160, 145);
+}
+
+.color-id-159 {
+	background-color: rgb(183, 81, 29);
+}
+
+.color-id-160 {
+	background-color: rgb(139, 97, 77);
+}
+
+.color-id-161 {
+	background-color: rgb(140, 75, 49);
+}
+
+.color-id-162 {
+	background-color: rgb(135, 61, 36);
+}
+
+.color-id-163 {
+	background-color: rgb(136, 58, 30);
+}
+
+.color-id-164 {
+	background-color: rgb(91, 66, 58);
+}
+
+.color-id-165 {
+	background-color: rgb(96, 61, 48);
+}
+
+.color-id-166 {
+	background-color: rgb(103, 52, 36);
+}
+
+.color-id-167 {
+	background-color: rgb(101, 43, 28);
+}
+
+.color-id-168 {
+	background-color: rgb(105, 42, 27);
+}
+
+.color-id-169 {
+	background-color: rgb(251, 153, 104);
+}
+
+.color-id-170 {
+	background-color: rgb(252, 121, 48);
+}
+
+.color-id-171 {
+	background-color: rgb(237, 195, 174);
+}
+
+.color-id-172 {
+	background-color: rgb(225, 103, 35);
+}
+
+.color-id-173 {
+	background-color: rgb(212, 196, 183);
+}
+
+.color-id-174 {
+	background-color: rgb(207, 117, 67);
+}
+
+.color-id-175 {
+	background-color: rgb(205, 98, 39);
+}
+
+.color-id-176 {
+	background-color: rgb(170, 106, 76);
+}
+
+.color-id-177 {
+	background-color: rgb(166, 82, 44);
+}
+
+.color-id-178 {
+	background-color: rgb(119, 61, 49);
+}
+
+.color-id-179 {
+	background-color: rgb(72, 51, 50);
+}
+
+.color-id-180 {
+	background-color: rgb(175, 46, 43);
+}
+
+.color-id-181 {
+	background-color: rgb(72, 37, 34);
+}
+
+.color-id-182 {
+	background-color: rgb(72, 30, 28);
+}
+
+.color-id-183 {
+	background-color: rgb(251, 238, 226);
+}
+
+.color-id-184 {
+	background-color: rgb(246, 220, 206);
+}
+
+.color-id-185 {
+	background-color: rgb(247, 207, 186);
+}
+
+.color-id-186 {
+	background-color: rgb(246, 173, 143);
+}
+
+.color-id-187 {
+	background-color: rgb(246, 140, 96);
+}
+
+.color-id-188 {
+	background-color: rgb(249, 114, 61);
+}
+
+.color-id-189 {
+	background-color: rgb(250, 93, 25);
+}
+
+.color-id-190 {
+	background-color: rgb(238, 128, 85);
+}
+
+.color-id-191 {
+	background-color: rgb(207, 72, 19);
+}
+
+.color-id-192 {
+	background-color: rgb(184, 148, 133);
+}
+
+.color-id-193 {
+	background-color: rgb(177, 75, 40);
+}
+
+.color-id-194 {
+	background-color: rgb(134, 48, 32);
+}
+
+.color-id-195 {
+	background-color: rgb(134, 38, 23);
+}
+
+.color-id-196 {
+	background-color: rgb(89, 38, 32);
+}
+
+.color-id-197 {
+	background-color: rgb(90, 31, 27);
+}
+
+.color-id-198 {
+	background-color: rgb(92, 30, 25);
+}
+
+.color-id-199 {
+	background-color: rgb(244, 199, 186);
+}
+
+.color-id-200 {
+	background-color: rgb(241, 118, 102);
+}
+
+.color-id-201 {
+	background-color: rgb(241, 86, 66);
+}
+
+.color-id-202 {
+	background-color: rgb(245, 57, 28);
+}
+
+.color-id-203 {
+	background-color: rgb(242, 90, 71);
+}
+
+.color-id-204 {
+	background-color: rgb(243, 59, 31);
+}
+
+.color-id-205 {
+	background-color: rgb(242, 185, 178);
+}
+
+.color-id-206 {
+	background-color: rgb(241, 151, 144);
+}
+
+.color-id-207 {
+	background-color: rgb(240, 90, 70);
+}
+
+.color-id-208 {
+	background-color: rgb(242, 62, 35);
+}
+
+.color-id-209 {
+	background-color: rgb(242, 202, 201);
+}
+
+.color-id-210 {
+	background-color: rgb(239, 175, 173);
+}
+
+.color-id-211 {
+	background-color: rgb(241, 144, 140);
+}
+
+.color-id-212 {
+	background-color: rgb(240, 63, 36);
+}
+
+.color-id-213 {
+	background-color: rgb(240, 161, 168);
+}
+
+.color-id-214 {
+	background-color: rgb(241, 147, 156);
+}
+
+.color-id-215 {
+	background-color: rgb(240, 124, 130);
+}
+
+.color-id-216 {
+	background-color: rgb(240, 74, 58);
+}
+
+.color-id-217 {
+	background-color: rgb(241, 60, 34);
+}
+
+.color-id-218 {
+	background-color: rgb(231, 124, 142);
+}
+
+.color-id-219 {
+	background-color: rgb(237, 90, 101);
+}
+
+.color-id-220 {
+	background-color: rgb(237, 72, 69);
+}
+
+.color-id-221 {
+	background-color: rgb(237, 59, 47);
+}
+
+.color-id-222 {
+	background-color: rgb(237, 51, 33);
+}
+
+.color-id-223 {
+	background-color: rgb(238, 72, 102);
+}
+
+.color-id-224 {
+	background-color: rgb(238, 72, 99);
+}
+
+.color-id-225 {
+	background-color: rgb(239, 71, 93);
+}
+
+.color-id-226 {
+	background-color: rgb(238, 63, 77);
+}
+
+.color-id-227 {
+	background-color: rgb(237, 51, 51);
+}
+
+.color-id-228 {
+	background-color: rgb(236, 43, 36);
+}
+
+.color-id-229 {
+	background-color: rgb(235, 38, 26);
+}
+
+.color-id-230 {
+	background-color: rgb(222, 42, 24);
+}
+
+.color-id-231 {
+	background-color: rgb(212, 37, 23);
+}
+
+.color-id-232 {
+	background-color: rgb(171, 55, 47);
+}
+
+.color-id-233 {
+	background-color: rgb(172, 31, 24);
+}
+
+.color-id-234 {
+	background-color: rgb(93, 49, 49);
+}
+
+.color-id-235 {
+	background-color: rgb(92, 34, 35);
+}
+
+.color-id-236 {
+	background-color: rgb(90, 25, 27);
+}
+
+.color-id-237 {
+	background-color: rgb(90, 18, 22);
+}
+
+.color-id-238 {
+	background-color: rgb(238, 162, 164);
+}
+
+.color-id-239 {
+	background-color: rgb(237, 85, 106);
+}
+
+.color-id-240 {
+	background-color: rgb(240, 55, 82);
+}
+
+.color-id-241 {
+	background-color: rgb(192, 72, 81);
+}
+
+.color-id-242 {
+	background-color: rgb(192, 44, 56);
+}
+
+.color-id-243 {
+	background-color: rgb(167, 83, 90);
+}
+
+.color-id-244 {
+	background-color: rgb(124, 24, 35);
+}
+
+.color-id-245 {
+	background-color: rgb(76, 31, 36);
+}
+
+.color-id-246 {
+	background-color: rgb(77, 16, 24);
+}
+
+.color-id-247 {
+	background-color: rgb(238, 39, 70);
+}
+
+.color-id-248 {
+	background-color: rgb(222, 28, 49);
+}
+
+.color-id-249 {
+	background-color: rgb(209, 26, 45);
+}
+
+.color-id-250 {
+	background-color: rgb(196, 90, 101);
+}
+
+.color-id-251 {
+	background-color: rgb(194, 31, 48);
+}
+
+.color-id-252 {
+	background-color: rgb(166, 27, 41);
+}
+
+.color-id-253 {
+	background-color: rgb(137, 78, 84);
+}
+
+.color-id-254 {
+	background-color: rgb(130, 32, 43);
+}
+
+.color-id-255 {
+	background-color: rgb(130, 17, 31);
+}
+
+.color-id-256 {
+	background-color: rgb(84, 30, 36);
+}
+
+.color-id-257 {
+	background-color: rgb(80, 10, 22);
+}
+
+.color-id-258 {
+	background-color: rgb(248, 235, 230);
+}
+
+.color-id-259 {
+	background-color: rgb(236, 118, 150);
+}
+
+.color-id-260 {
+	background-color: rgb(239, 52, 115);
+}
+
+.color-id-261 {
+	background-color: rgb(234, 114, 147);
+}
+
+.color-id-262 {
+	background-color: rgb(236, 155, 173);
+}
+
+.color-id-263 {
+	background-color: rgb(235, 80, 126);
+}
+
+.color-id-264 {
+	background-color: rgb(237, 47, 106);
+}
+
+.color-id-265 {
+	background-color: rgb(238, 184, 195);
+}
+
+.color-id-266 {
+	background-color: rgb(234, 81, 127);
+}
+
+.color-id-267 {
+	background-color: rgb(241, 196, 205);
+}
+
+.color-id-268 {
+	background-color: rgb(236, 138, 164);
+}
+
+.color-id-269 {
+	background-color: rgb(206, 87, 109);
+}
+
+.color-id-270 {
+	background-color: rgb(237, 157, 178);
+}
+
+.color-id-271 {
+	background-color: rgb(239, 130, 160);
+}
+
+.color-id-272 {
+	background-color: rgb(235, 60, 112);
+}
+
+.color-id-273 {
+	background-color: rgb(236, 44, 100);
+}
+
+.color-id-274 {
+	background-color: rgb(227, 180, 184);
+}
+
+.color-id-275 {
+	background-color: rgb(204, 22, 58);
+}
+
+.color-id-276 {
+	background-color: rgb(194, 124, 136);
+}
+
+.color-id-277 {
+	background-color: rgb(191, 53, 83);
+}
+
+.color-id-278 {
+	background-color: rgb(115, 87, 92);
+}
+
+.color-id-279 {
+	background-color: rgb(98, 22, 36);
+}
+
+.color-id-280 {
+	background-color: rgb(99, 7, 28);
+}
+
+.color-id-281 {
+	background-color: rgb(54, 40, 43);
+}
+
+.color-id-282 {
+	background-color: rgb(48, 22, 28);
+}
+
+.color-id-283 {
+	background-color: rgb(43, 18, 22);
+}
+
+.color-id-284 {
+	background-color: rgb(45, 12, 19);
+}
+
+.color-id-285 {
+	background-color: rgb(206, 94, 138);
+}
+
+.color-id-286 {
+	background-color: rgb(236, 78, 138);
+}
+
+.color-id-287 {
+	background-color: rgb(238, 44, 121);
+}
+
+.color-id-288 {
+	background-color: rgb(149, 28, 72);
+}
+
+.color-id-289 {
+	background-color: rgb(98, 29, 52);
+}
+
+.color-id-290 {
+	background-color: rgb(98, 16, 46);
+}
+
+.color-id-291 {
+	background-color: rgb(56, 33, 41);
+}
+
+.color-id-292 {
+	background-color: rgb(56, 25, 36);
+}
+
+.color-id-293 {
+	background-color: rgb(51, 20, 30);
+}
+
+.color-id-294 {
+	background-color: rgb(49, 15, 27);
+}
+
+.color-id-295 {
+	background-color: rgb(238, 166, 183);
+}
+
+.color-id-296 {
+	background-color: rgb(239, 73, 139);
+}
+
+.color-id-297 {
+	background-color: rgb(222, 120, 151);
+}
+
+.color-id-298 {
+	background-color: rgb(222, 63, 124);
+}
+
+.color-id-299 {
+	background-color: rgb(209, 60, 116);
+}
+
+.color-id-300 {
+	background-color: rgb(197, 112, 139);
+}
+
+.color-id-301 {
+	background-color: rgb(168, 69, 107);
+}
+
+.color-id-302 {
+	background-color: rgb(75, 30, 47);
+}
+
+.color-id-303 {
+	background-color: rgb(70, 22, 41);
+}
+
+.color-id-304 {
+	background-color: rgb(68, 14, 37);
+}
+
+.color-id-305 {
+	background-color: rgb(240, 201, 207);
+}
+
+.color-id-306 {
+	background-color: rgb(235, 160, 179);
+}
+
+.color-id-307 {
+	background-color: rgb(236, 45, 122);
+}
+
+.color-id-308 {
+	background-color: rgb(225, 108, 150);
+}
+
+.color-id-309 {
+	background-color: rgb(237, 227, 231);
+}
+
+.color-id-310 {
+	background-color: rgb(233, 215, 223);
+}
+
+.color-id-311 {
+	background-color: rgb(210, 86, 140);
+}
+
+.color-id-312 {
+	background-color: rgb(210, 53, 125);
+}
+
+.color-id-313 {
+	background-color: rgb(209, 194, 211);
+}
+
+.color-id-314 {
+	background-color: rgb(200, 173, 196);
+}
+
+.color-id-315 {
+	background-color: rgb(192, 142, 175);
+}
+
+.color-id-316 {
+	background-color: rgb(186, 47, 123);
+}
+
+.color-id-317 {
+	background-color: rgb(128, 118, 163);
+}
+
+.color-id-318 {
+	background-color: rgb(128, 109, 158);
+}
+
+.color-id-319 {
+	background-color: rgb(129, 92, 148);
+}
+
+.color-id-320 {
+	background-color: rgb(129, 60, 133);
+}
+
+.color-id-321 {
+	background-color: rgb(126, 22, 113);
+}
+
+.color-id-322 {
+	background-color: rgb(233, 204, 211);
+}
+
+.color-id-323 {
+	background-color: rgb(210, 118, 163);
+}
+
+.color-id-324 {
+	background-color: rgb(204, 85, 149);
+}
+
+.color-id-325 {
+	background-color: rgb(230, 210, 213);
+}
+
+.color-id-326 {
+	background-color: rgb(195, 86, 145);
+}
+
+.color-id-327 {
+	background-color: rgb(192, 111, 152);
+}
+
+.color-id-328 {
+	background-color: rgb(189, 174, 173);
+}
+
+.color-id-329 {
+	background-color: rgb(181, 152, 161);
+}
+
+.color-id-330 {
+	background-color: rgb(155, 30, 100);
+}
+
+.color-id-331 {
+	background-color: rgb(133, 109, 114);
+}
+
+.color-id-332 {
+	background-color: rgb(79, 56, 62);
+}
+
+.color-id-333 {
+	background-color: rgb(72, 41, 54);
+}
+
+.color-id-334 {
+	background-color: rgb(242, 231, 229);
+}
+
+.color-id-335 {
+	background-color: rgb(224, 200, 209);
+}
+
+.color-id-336 {
+	background-color: rgb(188, 132, 168);
+}
+
+.color-id-337 {
+	background-color: rgb(173, 101, 152);
+}
+
+.color-id-338 {
+	background-color: rgb(163, 92, 143);
+}
+
+.color-id-339 {
+	background-color: rgb(152, 54, 128);
+}
+
+.color-id-340 {
+	background-color: rgb(139, 38, 113);
+}
+
+.color-id-341 {
+	background-color: rgb(137, 66, 118);
+}
+
+.color-id-342 {
+	background-color: rgb(126, 32, 101);
+}
+
+.color-id-343 {
+	background-color: rgb(104, 23, 82);
+}
+
+.color-id-344 {
+	background-color: rgb(93, 63, 81);
+}
+
+.color-id-345 {
+	background-color: rgb(78, 42, 64);
+}
+
+.color-id-346 {
+	background-color: rgb(65, 28, 53);
+}
+
+.color-id-347 {
+	background-color: rgb(54, 41, 47);
+}
+
+.color-id-348 {
+	background-color: rgb(30, 19, 29);
+}
+
+.color-id-349 {
+	background-color: rgb(28, 13, 26);
+}
+
+.color-id-350 {
+	background-color: rgb(241, 240, 237);
+}
+
+.color-id-351 {
+	background-color: rgb(226, 225, 228);
+}
+
+.color-id-352 {
+	background-color: rgb(204, 204, 214);
+}
+
+.color-id-353 {
+	background-color: rgb(167, 168, 189);
+}
+
+.color-id-354 {
+	background-color: rgb(97, 100, 159);
+}
+
+.color-id-355 {
+	background-color: rgb(116, 117, 155);
+}
+
+.color-id-356 {
+	background-color: rgb(207, 204, 201);
+}
+
+.color-id-357 {
+	background-color: rgb(82, 82, 136);
+}
+
+.color-id-358 {
+	background-color: rgb(46, 49, 124);
+}
+
+.color-id-359 {
+	background-color: rgb(122, 115, 116);
+}
+
+.color-id-360 {
+	background-color: rgb(48, 47, 75);
+}
+
+.color-id-361 {
+	background-color: rgb(62, 56, 65);
+}
+
+.color-id-362 {
+	background-color: rgb(50, 47, 59);
+}
+
+.color-id-363 {
+	background-color: rgb(34, 32, 46);
+}
+
+.color-id-364 {
+	background-color: rgb(31, 32, 64);
+}
+
+.color-id-365 {
+	background-color: rgb(19, 17, 36);
+}
+
+.color-id-366 {
+	background-color: rgb(39, 117, 182);
+}
+
+.color-id-367 {
+	background-color: rgb(36, 116, 181);
+}
+
+.color-id-368 {
+	background-color: rgb(208, 223, 230);
+}
+
+.color-id-369 {
+	background-color: rgb(147, 181, 207);
+}
+
+.color-id-370 {
+	background-color: rgb(97, 154, 195);
+}
+
+.color-id-371 {
+	background-color: rgb(35, 118, 183);
+}
+
+.color-id-372 {
+	background-color: rgb(86, 152, 195);
+}
+
+.color-id-373 {
+	background-color: rgb(33, 119, 184);
+}
+
+.color-id-374 {
+	background-color: rgb(176, 213, 223);
+}
+
+.color-id-375 {
+	background-color: rgb(138, 188, 209);
+}
+
+.color-id-376 {
+	background-color: rgb(102, 169, 201);
+}
+
+.color-id-377 {
+	background-color: rgb(41, 131, 187);
+}
+
+.color-id-378 {
+	background-color: rgb(23, 114, 180);
+}
+
+.color-id-379 {
+	background-color: rgb(99, 187, 208);
+}
+
+.color-id-380 {
+	background-color: rgb(92, 179, 204);
+}
+
+.color-id-381 {
+	background-color: rgb(36, 134, 185);
+}
+
+.color-id-382 {
+	background-color: rgb(22, 119, 179);
+}
+
+.color-id-383 {
+	background-color: rgb(18, 107, 174);
+}
+
+.color-id-384 {
+	background-color: rgb(34, 162, 195);
+}
+
+.color-id-385 {
+	background-color: rgb(26, 148, 188);
+}
+
+.color-id-386 {
+	background-color: rgb(21, 139, 184);
+}
+
+.color-id-387 {
+	background-color: rgb(17, 119, 176);
+}
+
+.color-id-388 {
+	background-color: rgb(15, 89, 164);
+}
+
+.color-id-389 {
+	background-color: rgb(43, 115, 175);
+}
+
+.color-id-390 {
+	background-color: rgb(205, 209, 211);
+}
+
+.color-id-391 {
+	background-color: rgb(49, 112, 167);
+}
+
+.color-id-392 {
+	background-color: rgb(94, 97, 109);
+}
+
+.color-id-393 {
+	background-color: rgb(71, 81, 100);
+}
+
+.color-id-394 {
+	background-color: rgb(255, 254, 250);
+}
+
+.color-id-395 {
+	background-color: rgb(53, 51, 60);
+}
+
+.color-id-396 {
+	background-color: rgb(15, 20, 35);
+}
+
+.color-id-397 {
+	background-color: rgb(186, 204, 217);
+}
+
+.color-id-398 {
+	background-color: rgb(143, 178, 201);
+}
+
+.color-id-399 {
+	background-color: rgb(22, 97, 171);
+}
+
+.color-id-400 {
+	background-color: rgb(196, 203, 207);
+}
+
+.color-id-401 {
+	background-color: rgb(21, 85, 154);
+}
+
+.color-id-402 {
+	background-color: rgb(78, 124, 161);
+}
+
+.color-id-403 {
+	background-color: rgb(52, 108, 156);
+}
+
+.color-id-404 {
+	background-color: rgb(47, 47, 53);
+}
+
+.color-id-405 {
+	background-color: rgb(45, 46, 54);
+}
+
+.color-id-406 {
+	background-color: rgb(19, 24, 36);
+}
+
+.color-id-407 {
+	background-color: rgb(216, 227, 231);
+}
+
+.color-id-408 {
+	background-color: rgb(195, 215, 223);
+}
+
+.color-id-409 {
+	background-color: rgb(47, 144, 185);
+}
+
+.color-id-410 {
+	background-color: rgb(23, 129, 181);
+}
+
+.color-id-411 {
+	background-color: rgb(199, 210, 212);
+}
+
+.color-id-412 {
+	background-color: rgb(17, 101, 154);
+}
+
+.color-id-413 {
+	background-color: rgb(192, 196, 195);
+}
+
+.color-id-414 {
+	background-color: rgb(178, 187, 190);
+}
+
+.color-id-415 {
+	background-color: rgb(94, 121, 135);
+}
+
+.color-id-416 {
+	background-color: rgb(20, 74, 116);
+}
+
+.color-id-417 {
+	background-color: rgb(116, 120, 122);
+}
+
+.color-id-418 {
+	background-color: rgb(73, 92, 105);
+}
+
+.color-id-419 {
+	background-color: rgb(71, 72, 76);
+}
+
+.color-id-420 {
+	background-color: rgb(43, 51, 62);
+}
+
+.color-id-421 {
+	background-color: rgb(28, 41, 56);
+}
+
+.color-id-422 {
+	background-color: rgb(20, 35, 52);
+}
+
+.color-id-423 {
+	background-color: rgb(16, 31, 48);
+}
+
+.color-id-424 {
+	background-color: rgb(238, 247, 242);
+}
+
+.color-id-425 {
+	background-color: rgb(198, 230, 232);
+}
+
+.color-id-426 {
+	background-color: rgb(147, 213, 220);
+}
+
+.color-id-427 {
+	background-color: rgb(81, 196, 211);
+}
+
+.color-id-428 {
+	background-color: rgb(41, 183, 203);
+}
+
+.color-id-429 {
+	background-color: rgb(14, 176, 201);
+}
+
+.color-id-430 {
+	background-color: rgb(16, 174, 194);
+}
+
+.color-id-431 {
+	background-color: rgb(87, 195, 194);
+}
+
+.color-id-432 {
+	background-color: rgb(185, 222, 201);
+}
+
+.color-id-433 {
+	background-color: rgb(131, 203, 172);
+}
+
+.color-id-434 {
+	background-color: rgb(18, 170, 156);
+}
+
+.color-id-435 {
+	background-color: rgb(102, 193, 140);
+}
+
+.color-id-436 {
+	background-color: rgb(93, 190, 138);
+}
+
+.color-id-437 {
+	background-color: rgb(85, 187, 138);
+}
+
+.color-id-438 {
+	background-color: rgb(69, 183, 135);
+}
+
+.color-id-439 {
+	background-color: rgb(43, 174, 133);
+}
+
+.color-id-440 {
+	background-color: rgb(27, 167, 132);
+}
+
+.color-id-441 {
+	background-color: rgb(18, 161, 130);
+}
+
+.color-id-442 {
+	background-color: rgb(196, 215, 214);
+}
+
+.color-id-443 {
+	background-color: rgb(30, 158, 179);
+}
+
+.color-id-444 {
+	background-color: rgb(15, 149, 176);
+}
+
+.color-id-445 {
+	background-color: rgb(20, 145, 168);
+}
+
+.color-id-446 {
+	background-color: rgb(124, 171, 177);
+}
+
+.color-id-447 {
+	background-color: rgb(164, 172, 167);
+}
+
+.color-id-448 {
+	background-color: rgb(134, 157, 157);
+}
+
+.color-id-449 {
+	background-color: rgb(100, 142, 147);
+}
+
+.color-id-450 {
+	background-color: rgb(59, 129, 140);
+}
+
+.color-id-451 {
+	background-color: rgb(18, 110, 130);
+}
+
+.color-id-452 {
+	background-color: rgb(115, 124, 123);
+}
+
+.color-id-453 {
+	background-color: rgb(97, 113, 114);
+}
+
+.color-id-454 {
+	background-color: rgb(19, 72, 87);
+}
+
+.color-id-455 {
+	background-color: rgb(71, 75, 76);
+}
+
+.color-id-456 {
+	background-color: rgb(33, 55, 61);
+}
+
+.color-id-457 {
+	background-color: rgb(19, 44, 51);
+}
+
+.color-id-458 {
+	background-color: rgb(164, 202, 182);
+}
+
+.color-id-459 {
+	background-color: rgb(44, 150, 120);
+}
+
+.color-id-460 {
+	background-color: rgb(154, 190, 175);
+}
+
+.color-id-461 {
+	background-color: rgb(105, 167, 148);
+}
+
+.color-id-462 {
+	background-color: rgb(146, 179, 165);
+}
+
+.color-id-463 {
+	background-color: rgb(36, 128, 103);
+}
+
+.color-id-464 {
+	background-color: rgb(66, 134, 117);
+}
+
+.color-id-465 {
+	background-color: rgb(159, 163, 154);
+}
+
+.color-id-466 {
+	background-color: rgb(138, 152, 142);
+}
+
+.color-id-467 {
+	background-color: rgb(112, 136, 125);
+}
+
+.color-id-468 {
+	background-color: rgb(73, 117, 104);
+}
+
+.color-id-469 {
+	background-color: rgb(93, 101, 95);
+}
+
+.color-id-470 {
+	background-color: rgb(49, 74, 67);
+}
+
+.color-id-471 {
+	background-color: rgb(34, 62, 54);
+}
+
+.color-id-472 {
+	background-color: rgb(26, 59, 50);
+}
+
+.color-id-473 {
+	background-color: rgb(54, 52, 51);
+}
+
+.color-id-474 {
+	background-color: rgb(31, 38, 35);
+}
+
+.color-id-475 {
+	background-color: rgb(20, 30, 27);
+}
+
+.color-id-476 {
+	background-color: rgb(198, 223, 200);
+}
+
+.color-id-477 {
+	background-color: rgb(158, 204, 171);
+}
+
+.color-id-478 {
+	background-color: rgb(104, 184, 142);
+}
+
+.color-id-479 {
+	background-color: rgb(32, 161, 98);
+}
+
+.color-id-480 {
+	background-color: rgb(97, 172, 133);
+}
+
+.color-id-481 {
+	background-color: rgb(64, 160, 112);
+}
+
+.color-id-482 {
+	background-color: rgb(34, 148, 83);
+}
+
+.color-id-483 {
+	background-color: rgb(202, 211, 195);
+}
+
+.color-id-484 {
+	background-color: rgb(60, 149, 102);
+}
+
+.color-id-485 {
+	background-color: rgb(32, 137, 77);
+}
+
+.color-id-486 {
+	background-color: rgb(131, 167, 141);
+}
+
+.color-id-487 {
+	background-color: rgb(87, 149, 114);
+}
+
+.color-id-488 {
+	background-color: rgb(32, 127, 76);
+}
+
+.color-id-489 {
+	background-color: rgb(110, 139, 116);
+}
+
+.color-id-490 {
+	background-color: rgb(26, 104, 64);
+}
+
+.color-id-491 {
+	background-color: rgb(94, 102, 91);
+}
+
+.color-id-492 {
+	background-color: rgb(72, 91, 77);
+}
+
+.color-id-493 {
+	background-color: rgb(57, 55, 51);
+}
+
+.color-id-494 {
+	background-color: rgb(55, 56, 52);
+}
+
+.color-id-495 {
+	background-color: rgb(43, 49, 44);
+}
+
+.color-id-496 {
+	background-color: rgb(21, 35, 27);
+}
+
+.color-id-497 {
+	background-color: rgb(240, 245, 229);
+}
+
+.color-id-498 {
+	background-color: rgb(223, 236, 213);
+}
+
+.color-id-499 {
+	background-color: rgb(173, 213, 162);
+}
+
+.color-id-500 {
+	background-color: rgb(65, 179, 73);
+}
+
+.color-id-501 {
+	background-color: rgb(67, 178, 68);
+}
+
+.color-id-502 {
+	background-color: rgb(65, 174, 60);
+}
+
+.color-id-503 {
+	background-color: rgb(226, 231, 191);
+}
+
+.color-id-504 {
+	background-color: rgb(208, 222, 170);
+}
+
+.color-id-505 {
+	background-color: rgb(178, 207, 135);
+}
+
+.color-id-506 {
+	background-color: rgb(140, 194, 105);
+}
+
+.color-id-507 {
+	background-color: rgb(183, 208, 122);
+}
+
+.color-id-508 {
+	background-color: rgb(210, 217, 122);
+}
+
+.color-id-509 {
+	background-color: rgb(186, 207, 101);
+}
+
+.color-id-510 {
+	background-color: rgb(150, 194, 78);
+}
+
+.color-id-511 {
+	background-color: rgb(226, 216, 73);
+}
+
+.color-id-512 {
+	background-color: rgb(190, 201, 54);
+}
+
+.color-id-513 {
+	background-color: rgb(91, 174, 35);
+}
+
+.color-id-514 {
+	background-color: rgb(37, 61, 36);
+}
+
+.color-id-515 {
+	background-color: rgb(255, 254, 248);
+}
+
+.color-id-516 {
+	background-color: rgb(248, 244, 237);
+}
+
+.color-id-517 {
+	background-color: rgb(255, 254, 249);
+}
+
+.color-id-518 {
+	background-color: rgb(247, 244, 237);
+}
+
+.color-id-519 {
+	background-color: rgb(228, 223, 215);
+}
+
+.color-id-520 {
+	background-color: rgb(218, 212, 203);
+}
+
+.color-id-521 {
+	background-color: rgb(187, 181, 172);
+}
+
+.color-id-522 {
+	background-color: rgb(187, 181, 172);
+}
+
+.color-id-523 {
+	background-color: rgb(134, 126, 118);
+}
+
+.color-id-524 {
+	background-color: rgb(132, 124, 116);
+}
+
+.color-id-525 {
+	background-color: rgb(128, 118, 110);
+}
+
+.color-id-526 {
+	background-color: rgb(129, 119, 110);
+}
+
+"#;
