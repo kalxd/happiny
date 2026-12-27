@@ -2,6 +2,7 @@
 #include <gtkmm/box.h>
 #include <gtkmm/label.h>
 #include <gtkmm/signallistitemfactory.h>
+#include <gtkmm/gestureclick.h>
 #include <memory>
 #include <concepts>
 #include <string>
@@ -19,13 +20,26 @@ concept ModelFieldString = requires(F f, const XGData::ColorItem& item) {
 template <ModelFieldString F>
 Glib::RefPtr<Gtk::ColumnViewColumn> make_header_column(const Glib::ustring&& name, F f) {
 	auto factory = Gtk::SignalListItemFactory::create();
-	factory->signal_setup().connect([](const Glib::RefPtr<Gtk::ListItem> item) {
+	factory->signal_setup().connect([f](const Glib::RefPtr<Gtk::ListItem> item) {
+		auto cell_layout = Gtk::make_managed<Gtk::Box>(Gtk::Orientation::HORIZONTAL);
+
 		auto label = Gtk::make_managed<Gtk::Label>("");
-		item->set_child(*label);
+		cell_layout->append(*label);
+
+		auto gesture = Gtk::GestureClick::create();
+		gesture->signal_pressed().connect([f, item, cell_layout](int, double, double) {
+			auto clipboard = cell_layout->get_clipboard();
+			const auto model = std::dynamic_pointer_cast<ColorTableModel>(item->get_item());
+			const auto s = f(model->item);
+			clipboard->set_text(s);
+		});
+		cell_layout->add_controller(gesture);
+		item->set_child(*cell_layout);
 	});
 	factory->signal_bind().connect([f](const Glib::RefPtr<Gtk::ListItem> item) {
 		auto model = std::dynamic_pointer_cast<ColorTableModel>(item->get_item());
-		auto label = dynamic_cast<Gtk::Label*>(item->get_child());
+		auto cell_layout = dynamic_cast<Gtk::Box*>(item->get_child());
+		auto label = dynamic_cast<Gtk::Label*>(cell_layout->get_first_child());
 		auto s = f(model->item);
 		label->set_text(s);
 	});
