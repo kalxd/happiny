@@ -33,6 +33,13 @@ MainWindow::MainWindow() {
 
 	this->search_bar.entry.signal_search_changed().connect([this]() {
 		const auto word = this->search_bar.entry.get_text();
-		this->table.set_search(word);
+		const auto trimmed_word = std::string(word);
+
+		if (word.empty()) {
+			this->table.clear_search();
+		}
+		else {
+			this->table.set_search(word);
+		}
 	});
 }
