@@ -21,7 +21,7 @@ jobs:
             bin_name: happiny
             rust_target: x86_64-unknown-linux-gnu
 
-          - os: macos-latest
+          - os: macos-x64-latest
             artifact_name: happiny-macos-arm64
             bin_name: happiny
             rust_target: aarch64-apple-darwin
