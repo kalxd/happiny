@@ -21,10 +21,10 @@ jobs:
             bin_name: happiny
             rust_target: x86_64-unknown-linux-gnu
 
-          - os: macos-x64-latest
-            artifact_name: happiny-macos-arm64
-            bin_name: happiny
-            rust_target: aarch64-apple-darwin
+          # - os: macos-x64-latest
+          #   artifact_name: happiny-macos-arm64
+          #   bin_name: happiny
+          #  rust_target: aarch64-apple-darwin
 
           - os: windows-latest
             artifact_name: happiny-windows-x86_64.exe
@@ -59,6 +59,7 @@ jobs:
             mingw-w64-ucrt-x86_64-make
             mingw-w64-ucrt-x86_64-pkgconf
             mingw-w64-ucrt-x86_64-gtkmm-4.0
+            make
 
       - name: Install Rust 1.100.1
         uses: dtolnay/rust-toolchain@master
