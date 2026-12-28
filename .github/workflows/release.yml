@@ -83,8 +83,7 @@ jobs:
         if: runner.os == 'Windows'
         shell: msys2 {0}
         run: |
-          export PATH="$PATH:/c/Users/$USER/.cargo/bin"
-          cmake -B build/release -G "Unix Makefiles" -DCMAKE_BUILD_TYPE=Release
+          cmake -B build/release -DCMAKE_BUILD_TYPE=Release
           cd build/release/
           make -j$(nproc)
 
