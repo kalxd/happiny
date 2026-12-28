@@ -1,0 +1,119 @@
+name: Build and Release Happiny
+
+on:
+  push:
+    tags:
+      - 'v*'
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    name: Build (${{ matrix.os }})
+    runs-on: ${{ matrix.os }}
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - os: ubuntu-latest
+            artifact_name: happiny-linux-x86_64
+            bin_name: happiny
+            rust_target: x86_64-unknown-linux-gnu
+
+          - os: macos-latest
+            artifact_name: happiny-macos-arm64
+            bin_name: happiny
+            rust_target: aarch64-apple-darwin
+
+          - os: windows-latest
+            artifact_name: happiny-windows-x86_64.exe
+            bin_name: happiny.exe
+            rust_target: x86_64-pc-windows-gnu
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Install dependencies (Linux)
+        if: runner.os == 'Linux'
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y build-essential cmake pkg-config libgtkmm-4.0-dev
+
+      - name: Install dependencies (macOS)
+        if: runner.os == 'macOS'
+        run: |
+          brew update
+          brew install cmake pkg-config gtkmm4
+
+      - name: Setup MSYS2 & dependencies (Windows)
+        if: runner.os == 'Windows'
+        uses: msys2/setup-msys2@v2
+        with:
+          msystem: UCRT64
+          update: true
+          install: >-
+            mingw-w64-ucrt-x86_64-gcc
+            mingw-w64-ucrt-x86_64-cmake
+            mingw-w64-ucrt-x86_64-make
+            mingw-w64-ucrt-x86_64-pkgconf
+            mingw-w64-ucrt-x86_64-gtkmm-4.0
+
+      - name: Install Rust 1.100.1
+        uses: dtolnay/rust-toolchain@master
+        with:
+          toolchain: 1.100.1
+          targets: ${{ matrix.rust_target }}
+
+      - name: Build Rust staticlib & headers
+        shell: bash
+        run: |
+          cd data/
+          cargo build --release
+
+      - name: Configure and Build C++ (Unix)
+        if: runner.os != 'Windows'
+        shell: bash
+        run: |
+          cmake -B build/release -DCMAKE_BUILD_TYPE=Release
+          cmake --build build/release -j$(nproc 2>/dev/null || sysctl -n hw.ncpu)
+
+      - name: Configure and Build C++ (Windows)
+        if: runner.os == 'Windows'
+        shell: msys2 {0}
+        run: |
+          export PATH="$PATH:/c/Users/$USER/.cargo/bin"
+          cmake -B build/release -G "Unix Makefiles" -DCMAKE_BUILD_TYPE=Release
+          cd build/release/
+          make -j$(nproc)
+
+      - name: Prepare binary artifact
+        shell: bash
+        run: |
+          mkdir -p dist
+          cp build/release/${{ matrix.bin_name }} dist/${{ matrix.artifact_name }}
+
+      - name: Upload build artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: ${{ matrix.artifact_name }}
+          path: dist/${{ matrix.artifact_name }}
+
+  release:
+    name: Create GitHub Release
+    needs: build
+    runs-on: ubuntu-latest
+    if: startsWith(github.ref, 'refs/tags/') # 仅在推送 tag 时执行发布
+    steps:
+      - name: Download all artifacts
+        uses: actions/download-artifact@v4
+        with:
+          path: artifacts
+          merge-multiple: true
+
+      - name: Publish Release
+        uses: softprops/action-gh-release@v2
+        with:
+          files: artifacts/*
+          generate_release_notes: true
